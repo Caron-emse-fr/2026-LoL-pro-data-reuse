@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LeagueSchema",
+  "type": "object",
+  "required": ["league_id", "global_stats", "teams"],
+  "properties": {
+    "league_id": { "type": "string", "example": "LCK" },
+    "global_stats": {
+      "type": "object",
+      "properties": {
+        "total_games": { "type": "integer"},
+        "avg_duration_sec": { "type": "integer"},
+        "blue_side_winrate": { "type": "number"},
+        "red_side_winrate": { "type": "number"},
+        "avg_kills_per_game": { "type": "number"},
+        "top_picked": {
+          "type": "array",
+          "description": "Top 5 most picked champions",
+          "items": {
+            "type": "object",
+            "properties": {
+              "champion": { "type": "string" },
+              "count": { "type": "integer" },
+              "winrate": { "type": "number" }
+            }
+          }
+        },
+        "top_banned": {
+          "type": "array",
+          "description": "Top 5 most banned champions",
+          "items": {
+            "type": "object",
+            "properties": {
+              "champion": { "type": "string" },
+              "count": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    "teams": {
+      "type": "array",
+      "description": "List of teams in the league with their stats",
+      "items": {
+        "type": "object",
+        "required": ["team_name", "slug", "winrate", "record"],
+        "properties": {
+          "team_name": { "type": "string" },
+          "slug": { "type": "string" },
+          "logo_url": { "type": "string" },
+          "record": { "type": "string", "description": "BO summary" },
+          "winrate": { "type": "number", "description": "Games WR (%)" }
+        }
+      }
+    }
+  } 
+}

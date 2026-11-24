@@ -1,0 +1,143 @@
+{
+    "$schema" : "http://json-schema.org/draft-07/schema#",
+    "title" : "TeamMatchesSchema",
+    "type" : "object",
+    "required" : ["team_name", "slug", "competitions"],
+    "properties": {
+    "team_name": { "type": "string" },
+    "slug": { "type": "string" },
+    "logo_url": { "type": "string" },
+    "competitions": {
+      "type": "object",
+      "description": "Indexed by league_id (ex: 'LCK', 'MSI')",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["roster", "splits"],
+        "properties": {
+          "roster": {
+            "type": "array",
+            "description": "Players who played at least 1 game during the competition (sorted by role)",
+            "items": {
+              "type": "object",
+              "required": ["playername", "position", "games_played", "kda_ratio", "total_kda", "avg_kda", "top_picks"],
+              "properties": {
+                "playername": { "type": "string"},
+                "position": { "type": "string", "enum": ["top", "jng", "mid", "bot", "sup"] },
+                "games_played": { "type": "integer"},
+                "kda_ratio": {
+                  "type": "number",
+                  "description": "Ratio (Kills + Assists) / max(1, Deaths)"
+                },
+                "total_kda": {
+                  "type": "object",
+                  "description": "Total KDA over the entire competition",
+                  "properties": {
+                    "kills": { "type": "integer" },
+                    "deaths": { "type": "integer" },
+                    "assists": { "type": "integer" }
+                  }
+                },
+                "avg_kda": {
+                  "type": "object",
+                  "description": "Average KDA per game over the competition",
+                  "properties": {
+                    "kills": { "type": "number" },
+                    "deaths": { "type": "number" },
+                    "assists": { "type": "number" }
+                  }
+                },
+                "top_picks": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "description": "Top 5 champions played by the player during the competition (sorted by games played)",
+                  "items": {
+                    "type": "object",
+                    "required": ["champion", "games", "winrate"],
+                    "properties": {
+                      "champion": { "type": "string"},
+                      "games": { "type": "integer"},
+                      "winrate": { "type": "number"}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "splits": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["split_name", "series"],
+              "properties": {
+                "split_name": { "type": "string" },
+                "series": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["date", "is_playoffs", "opponent", "score", "win", "games"],
+                    "properties": {
+                      "date": { "type": "string" },
+                      "is_playoffs": { "type": "boolean" },
+                      "opponent": {
+                        "type": "object",
+                        "properties": {
+                          "team_name": { "type": "string" },
+                          "slug": { "type": "string" },
+                          "logo_url": { "type": "string" }
+                        }
+                      },
+                      "score": { "type": "string" },
+                      "win": { "type": "boolean" },
+                      "games": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "required": ["game_number", "duration_sec", "win", "side", "kills", "gold_at_15", "bans", "picks"],
+                          "properties": {
+                            "game_number": { "type": "integer" },
+                            "duration_sec": { "type": "integer" },
+                            "win": { "type": "boolean" },
+                            "side": { "type": "string", "enum": ["Blue", "Red"] },
+                            "kills": {
+                              "type": "object",
+                              "properties": {
+                                "team": { "type": "integer" },
+                                "opponent": { "type": "integer" }
+                              }
+                            },
+                            "gold_at_15": {
+                              "type": "object",
+                              "properties": {
+                                "team": { "type": "integer" },
+                                "opponent": { "type": "integer" },
+                                "diff": { "type": "integer" }
+                              }
+                            },
+                            "bans": {
+                              "type": "object",
+                              "properties": {
+                                "team": { "type": "array", "items": { "type": "string" } },
+                                "opponent": { "type": "array", "items": { "type": "string" } }
+                              }
+                            },
+                            "picks": {
+                              "type": "object",
+                              "properties": {
+                                "team": { "type": "array", "items": { "type": "string" } },
+                                "opponent": { "type": "array", "items": { "type": "string" } }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
