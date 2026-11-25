@@ -17,9 +17,12 @@ def make_sub_csv():
     df_players = df_players[est_ligue_T1 | est_EWC_principal_players]
     df_team = df_team[est_ligue_T1_team | est_EWC_principal_teams]
 
-    df_players.to_csv(dossier / 'chaincc-players-2026-T1.csv', index=False)
+    df_team_final = df_team[["game_id","date","league","split","playoffs","side","team_name","opponent_team_name","result","gamelength","ban1","ban2","ban3","ban4","ban5","pick1","pick2","pick3","pick4","pick5","teamkills","teamdeaths","goldat15","golddiffat15"]]
+    df_players_final = df_players[["game_id","date","league","split","playoffs","team_name","opponent_team_name","side","position","playername","champion","result","gamelength","kills","deaths","assists"]]
+    
+    df_players_final.to_csv(dossier / 'chaincc-players-2026-T1.csv', index=False)
     print("Players OK")
-    df_team.to_csv(dossier / 'chaincc-teams-2026-T1.csv', index=False)
+    df_team_final.to_csv(dossier / 'chaincc-teams-2026-T1.csv', index=False)
     print("Teams OK")
 
 def team_per_league():

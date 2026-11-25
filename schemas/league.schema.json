@@ -4,7 +4,7 @@
   "type": "object",
   "required": ["league_id", "global_stats", "teams"],
   "properties": {
-    "league_id": { "type": "string", "example": "LCK" },
+    "league_id": { "type": "string" },
     "global_stats": {
       "type": "object",
       "properties": {
@@ -48,7 +48,7 @@
           "team_name": { "type": "string" },
           "slug": { "type": "string" },
           "logo_url": { "type": "string" },
-          "record": { "type": "string", "description": "BO summary" },
+          "record": { "type": "string", "description": "BOs summary" },
           "winrate": { "type": "number", "description": "Games WR (%)" }
         }
       }
