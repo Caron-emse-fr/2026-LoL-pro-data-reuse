@@ -1,0 +1,146 @@
+{
+  "league_id": "DCGI",
+  "global_stats": {
+    "total_games": 71,
+    "avg_duration_sec": 30.37,
+    "blue_side_winrate": 0.49,
+    "red_side_winrate": 0.51,
+    "avg_kills_per_game": 14.18,
+    "avg_gold_at_15": 14548.13,
+    "top_picked": [
+      {
+        "champion": "Ryze",
+        "pick_count": 24,
+        "winrate": 0.46
+      },
+      {
+        "champion": "Rumble",
+        "pick_count": 23,
+        "winrate": 0.48
+      },
+      {
+        "champion": "Lulu",
+        "pick_count": 20,
+        "winrate": 0.55
+      },
+      {
+        "champion": "Lucian",
+        "pick_count": 19,
+        "winrate": 0.58
+      },
+      {
+        "champion": "Milio",
+        "pick_count": 19,
+        "winrate": 0.58
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Cassiopeia",
+        "ban_count": 56
+      },
+      {
+        "champion": "Nocturne",
+        "ban_count": 47
+      },
+      {
+        "champion": "Vi",
+        "ban_count": 40
+      },
+      {
+        "champion": "Qiyana",
+        "ban_count": 35
+      },
+      {
+        "champion": "Olaf",
+        "ban_count": 28
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "BNK FEARX",
+      "slug": "bnk_fearx",
+      "logo_url": "/team/bnk_fearx.png",
+      "number_of_games": 17,
+      "winrate": 0.71
+    },
+    {
+      "team_name": "FlyQuest",
+      "slug": "flyquest",
+      "logo_url": "/team/flyquest.png",
+      "number_of_games": 15,
+      "winrate": 0.53
+    },
+    {
+      "team_name": "GAM Esports",
+      "slug": "gam_esports",
+      "logo_url": "/team/gam_esports.png",
+      "number_of_games": 7,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "HANJIN BRION",
+      "slug": "hanjin_brion",
+      "logo_url": "/team/hanjin_brion.png",
+      "number_of_games": 16,
+      "winrate": 0.56
+    },
+    {
+      "team_name": "JD Gaming",
+      "slug": "jd_gaming",
+      "logo_url": "/team/jd_gaming.png",
+      "number_of_games": 13,
+      "winrate": 0.46
+    },
+    {
+      "team_name": "KT Rolster",
+      "slug": "kt_rolster",
+      "logo_url": "/team/kt_rolster.png",
+      "number_of_games": 12,
+      "winrate": 0.58
+    },
+    {
+      "team_name": "LGD Gaming",
+      "slug": "lgd_gaming",
+      "logo_url": "/team/lgd_gaming.png",
+      "number_of_games": 10,
+      "winrate": 0.5
+    },
+    {
+      "team_name": "Natus Vincere",
+      "slug": "natus_vincere",
+      "logo_url": "/team/natus_vincere.png",
+      "number_of_games": 9,
+      "winrate": 0.44
+    },
+    {
+      "team_name": "RED Canids",
+      "slug": "red_canids",
+      "logo_url": "/team/red_canids.png",
+      "number_of_games": 7,
+      "winrate": 0.14
+    },
+    {
+      "team_name": "Shopify Rebellion",
+      "slug": "shopify_rebellion",
+      "logo_url": "/team/shopify_rebellion.png",
+      "number_of_games": 8,
+      "winrate": 0.38
+    },
+    {
+      "team_name": "Team Vitality",
+      "slug": "team_vitality",
+      "logo_url": "/team/team_vitality.png",
+      "number_of_games": 10,
+      "winrate": 0.6
+    },
+    {
+      "team_name": "Team WE",
+      "slug": "team_we",
+      "logo_url": "/team/team_we.png",
+      "number_of_games": 18,
+      "winrate": 0.56
+    }
+  ]
+}

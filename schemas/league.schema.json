@@ -9,10 +9,11 @@
       "type": "object",
       "properties": {
         "total_games": { "type": "integer"},
-        "avg_duration_sec": { "type": "integer"},
+        "avg_duration_sec": { "type": "number"},
         "blue_side_winrate": { "type": "number"},
         "red_side_winrate": { "type": "number"},
         "avg_kills_per_game": { "type": "number"},
+        "avg_gold_at_15": { "type": "number"},
         "top_picked": {
           "type": "array",
           "description": "Top 5 most picked champions",
@@ -43,12 +44,12 @@
       "description": "List of teams in the league with their stats",
       "items": {
         "type": "object",
-        "required": ["team_name", "slug", "winrate", "record"],
+        "required": ["team_name", "slug", "winrate"],
         "properties": {
           "team_name": { "type": "string" },
           "slug": { "type": "string" },
           "logo_url": { "type": "string" },
-          "record": { "type": "string", "description": "BOs summary" },
+          "number_of_games": { "type": "integer", "description": "Number of games played" },
           "winrate": { "type": "number", "description": "Games WR (%)" }
         }
       }

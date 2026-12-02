@@ -1,0 +1,132 @@
+{
+  "league_id": "LCK",
+  "global_stats": {
+    "total_games": 502,
+    "avg_duration_sec": 32.21,
+    "blue_side_winrate": 0.56,
+    "red_side_winrate": 0.44,
+    "avg_kills_per_game": 14.69,
+    "avg_gold_at_15": 26522.1,
+    "top_picked": [
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 151,
+        "winrate": 0.54
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 147,
+        "winrate": 0.56
+      },
+      {
+        "champion": "Xin Zhao",
+        "pick_count": 134,
+        "winrate": 0.47
+      },
+      {
+        "champion": "Ezreal",
+        "pick_count": 132,
+        "winrate": 0.43
+      },
+      {
+        "champion": "Pantheon",
+        "pick_count": 126,
+        "winrate": 0.47
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Orianna",
+        "ban_count": 300
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 268
+      },
+      {
+        "champion": "Rumble",
+        "ban_count": 235
+      },
+      {
+        "champion": "Bard",
+        "ban_count": 206
+      },
+      {
+        "champion": "Nocturne",
+        "ban_count": 204
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "BNK FEARX",
+      "slug": "bnk_fearx",
+      "logo_url": "/team/bnk_fearx.png",
+      "number_of_games": 111,
+      "winrate": 0.47
+    },
+    {
+      "team_name": "DN SOOPers",
+      "slug": "dn_soopers",
+      "logo_url": "/team/dn_soopers.png",
+      "number_of_games": 88,
+      "winrate": 0.32
+    },
+    {
+      "team_name": "Dplus Kia",
+      "slug": "dplus_kia",
+      "logo_url": "/team/dplus_kia.png",
+      "number_of_games": 120,
+      "winrate": 0.54
+    },
+    {
+      "team_name": "Gen.G",
+      "slug": "gen.g",
+      "logo_url": "/team/gen.g.png",
+      "number_of_games": 100,
+      "winrate": 0.75
+    },
+    {
+      "team_name": "HANJIN BRION",
+      "slug": "hanjin_brion",
+      "logo_url": "/team/hanjin_brion.png",
+      "number_of_games": 93,
+      "winrate": 0.4
+    },
+    {
+      "team_name": "Hanwha Life Esports",
+      "slug": "hanwha_life_esports",
+      "logo_url": "/team/hanwha_life_esports.png",
+      "number_of_games": 99,
+      "winrate": 0.6
+    },
+    {
+      "team_name": "KT Rolster",
+      "slug": "kt_rolster",
+      "logo_url": "/team/kt_rolster.png",
+      "number_of_games": 102,
+      "winrate": 0.49
+    },
+    {
+      "team_name": "Kiwoom DRX",
+      "slug": "kiwoom_drx",
+      "logo_url": "/team/kiwoom_drx.png",
+      "number_of_games": 96,
+      "winrate": 0.39
+    },
+    {
+      "team_name": "Nongshim RedForce",
+      "slug": "nongshim_redforce",
+      "logo_url": "/team/nongshim_redforce.png",
+      "number_of_games": 86,
+      "winrate": 0.4
+    },
+    {
+      "team_name": "T1",
+      "slug": "t1",
+      "logo_url": "/team/t1.png",
+      "number_of_games": 109,
+      "winrate": 0.6
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "league_id": "EWC",
+  "global_stats": {
+    "total_games": 51,
+    "avg_duration_sec": 32.62,
+    "blue_side_winrate": 0.53,
+    "red_side_winrate": 0.47,
+    "avg_kills_per_game": 16.31,
+    "avg_gold_at_15": 26753.29,
+    "top_picked": [
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 20,
+        "winrate": 0.4
+      },
+      {
+        "champion": "Syndra",
+        "pick_count": 19,
+        "winrate": 0.53
+      },
+      {
+        "champion": "Camille",
+        "pick_count": 19,
+        "winrate": 0.42
+      },
+      {
+        "champion": "Ezreal",
+        "pick_count": 18,
+        "winrate": 0.56
+      },
+      {
+        "champion": "Cassiopeia",
+        "pick_count": 17,
+        "winrate": 0.53
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Poppy",
+        "ban_count": 38
+      },
+      {
+        "champion": "Nocturne",
+        "ban_count": 33
+      },
+      {
+        "champion": "Vi",
+        "ban_count": 30
+      },
+      {
+        "champion": "Jayce",
+        "ban_count": 27
+      },
+      {
+        "champion": "Orianna",
+        "ban_count": 27
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Anyone's Legend",
+      "slug": "anyone's_legend",
+      "logo_url": "/team/anyone's_legend.png",
+      "number_of_games": 4,
+      "winrate": 0.5
+    },
+    {
+      "team_name": "Bilibili Gaming",
+      "slug": "bilibili_gaming",
+      "logo_url": "/team/bilibili_gaming.png",
+      "number_of_games": 5,
+      "winrate": 0.6
+    },
+    {
+      "team_name": "Dplus Kia",
+      "slug": "dplus_kia",
+      "logo_url": "/team/dplus_kia.png",
+      "number_of_games": 14,
+      "winrate": 0.79
+    },
+    {
+      "team_name": "FURIA",
+      "slug": "furia",
+      "logo_url": "/team/furia.png",
+      "number_of_games": 3,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "G2 Esports",
+      "slug": "g2_esports",
+      "logo_url": "/team/g2_esports.png",
+      "number_of_games": 4,
+      "winrate": 0.25
+    },
+    {
+      "team_name": "GAM Esports",
+      "slug": "gam_esports",
+      "logo_url": "/team/gam_esports.png",
+      "number_of_games": 6,
+      "winrate": 0.33
+    },
+    {
+      "team_name": "Gen.G",
+      "slug": "gen.g",
+      "logo_url": "/team/gen.g.png",
+      "number_of_games": 10,
+      "winrate": 0.7
+    },
+    {
+      "team_name": "Hanwha Life Esports",
+      "slug": "hanwha_life_esports",
+      "logo_url": "/team/hanwha_life_esports.png",
+      "number_of_games": 4,
+      "winrate": 0.5
+    },
+    {
+      "team_name": "JD Gaming",
+      "slug": "jd_gaming",
+      "logo_url": "/team/jd_gaming.png",
+      "number_of_games": 6,
+      "winrate": 0.5
+    },
+    {
+      "team_name": "Karmine Corp",
+      "slug": "karmine_corp",
+      "logo_url": "/team/karmine_corp.png",
+      "number_of_games": 14,
+      "winrate": 0.57
+    },
+    {
+      "team_name": "LYON",
+      "slug": "lyon",
+      "logo_url": "/team/lyon.png",
+      "number_of_games": 3,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "LØS",
+      "slug": "løs",
+      "logo_url": "/team/løs.png",
+      "number_of_games": 5,
+      "winrate": 0.4
+    },
+    {
+      "team_name": "Movistar KOI",
+      "slug": "movistar_koi",
+      "logo_url": "/team/movistar_koi.png",
+      "number_of_games": 4,
+      "winrate": 0.25
+    },
+    {
+      "team_name": "Sentinels",
+      "slug": "sentinels",
+      "logo_url": "/team/sentinels.png",
+      "number_of_games": 4,
+      "winrate": 0.25
+    },
+    {
+      "team_name": "T1",
+      "slug": "t1",
+      "logo_url": "/team/t1.png",
+      "number_of_games": 12,
+      "winrate": 0.58
+    },
+    {
+      "team_name": "Team Secret",
+      "slug": "team_secret",
+      "logo_url": "/team/team_secret.png",
+      "number_of_games": 4,
+      "winrate": 0.25
+    }
+  ]
+}

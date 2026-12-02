@@ -1,0 +1,118 @@
+{
+  "league_id": "CBLOL",
+  "global_stats": {
+    "total_games": 275,
+    "avg_duration_sec": 32.82,
+    "blue_side_winrate": 0.59,
+    "red_side_winrate": 0.41,
+    "avg_kills_per_game": 13.58,
+    "avg_gold_at_15": 26316.57,
+    "top_picked": [
+      {
+        "champion": "Ezreal",
+        "pick_count": 82,
+        "winrate": 0.49
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 82,
+        "winrate": 0.49
+      },
+      {
+        "champion": "Rumble",
+        "pick_count": 79,
+        "winrate": 0.48
+      },
+      {
+        "champion": "K'Sante",
+        "pick_count": 73,
+        "winrate": 0.41
+      },
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 68,
+        "winrate": 0.49
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Nocturne",
+        "ban_count": 131
+      },
+      {
+        "champion": "Orianna",
+        "ban_count": 120
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 117
+      },
+      {
+        "champion": "Akali",
+        "ban_count": 109
+      },
+      {
+        "champion": "Jarvan IV",
+        "ban_count": 107
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "FURIA",
+      "slug": "furia",
+      "logo_url": "/team/furia.png",
+      "number_of_games": 85,
+      "winrate": 0.66
+    },
+    {
+      "team_name": "Fluxo W7M",
+      "slug": "fluxo_w7m",
+      "logo_url": "/team/fluxo_w7m.png",
+      "number_of_games": 55,
+      "winrate": 0.38
+    },
+    {
+      "team_name": "LOUD",
+      "slug": "loud",
+      "logo_url": "/team/loud.png",
+      "number_of_games": 75,
+      "winrate": 0.59
+    },
+    {
+      "team_name": "Leviatan",
+      "slug": "leviatan",
+      "logo_url": "/team/leviatan.png",
+      "number_of_games": 51,
+      "winrate": 0.27
+    },
+    {
+      "team_name": "LØS",
+      "slug": "løs",
+      "logo_url": "/team/løs.png",
+      "number_of_games": 86,
+      "winrate": 0.62
+    },
+    {
+      "team_name": "RED Canids",
+      "slug": "red_canids",
+      "logo_url": "/team/red_canids.png",
+      "number_of_games": 77,
+      "winrate": 0.53
+    },
+    {
+      "team_name": "Vivo Keyd Stars",
+      "slug": "vivo_keyd_stars",
+      "logo_url": "/team/vivo_keyd_stars.png",
+      "number_of_games": 63,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "paiN Gaming",
+      "slug": "pain_gaming",
+      "logo_url": "/team/pain_gaming.png",
+      "number_of_games": 58,
+      "winrate": 0.33
+    }
+  ]
+}

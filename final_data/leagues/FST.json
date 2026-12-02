@@ -1,0 +1,118 @@
+{
+  "league_id": "FST",
+  "global_stats": {
+    "total_games": 45,
+    "avg_duration_sec": 30.48,
+    "blue_side_winrate": 0.67,
+    "red_side_winrate": 0.33,
+    "avg_kills_per_game": 13.97,
+    "avg_gold_at_15": 26507.71,
+    "top_picked": [
+      {
+        "champion": "Yunara",
+        "pick_count": 13,
+        "winrate": 0.69
+      },
+      {
+        "champion": "Vi",
+        "pick_count": 12,
+        "winrate": 0.5
+      },
+      {
+        "champion": "Ahri",
+        "pick_count": 12,
+        "winrate": 0.42
+      },
+      {
+        "champion": "Aurora",
+        "pick_count": 12,
+        "winrate": 0.33
+      },
+      {
+        "champion": "Xin Zhao",
+        "pick_count": 11,
+        "winrate": 0.73
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Ryze",
+        "ban_count": 34
+      },
+      {
+        "champion": "Orianna",
+        "ban_count": 33
+      },
+      {
+        "champion": "Karma",
+        "ban_count": 25
+      },
+      {
+        "champion": "Rumble",
+        "ban_count": 23
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 22
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "BNK FEARX",
+      "slug": "bnk_fearx",
+      "logo_url": "/team/bnk_fearx.png",
+      "number_of_games": 11,
+      "winrate": 0.45
+    },
+    {
+      "team_name": "Bilibili Gaming",
+      "slug": "bilibili_gaming",
+      "logo_url": "/team/bilibili_gaming.png",
+      "number_of_games": 15,
+      "winrate": 0.8
+    },
+    {
+      "team_name": "G2 Esports",
+      "slug": "g2_esports",
+      "logo_url": "/team/g2_esports.png",
+      "number_of_games": 16,
+      "winrate": 0.62
+    },
+    {
+      "team_name": "Gen.G",
+      "slug": "gen.g",
+      "logo_url": "/team/gen.g.png",
+      "number_of_games": 9,
+      "winrate": 0.67
+    },
+    {
+      "team_name": "JD Gaming",
+      "slug": "jd_gaming",
+      "logo_url": "/team/jd_gaming.png",
+      "number_of_games": 13,
+      "winrate": 0.46
+    },
+    {
+      "team_name": "LOUD",
+      "slug": "loud",
+      "logo_url": "/team/loud.png",
+      "number_of_games": 8,
+      "winrate": 0.25
+    },
+    {
+      "team_name": "LYON",
+      "slug": "lyon",
+      "logo_url": "/team/lyon.png",
+      "number_of_games": 12,
+      "winrate": 0.33
+    },
+    {
+      "team_name": "Team Secret Whales",
+      "slug": "team_secret_whales",
+      "logo_url": "/team/team_secret_whales.png",
+      "number_of_games": 6,
+      "winrate": 0.0
+    }
+  ]
+}

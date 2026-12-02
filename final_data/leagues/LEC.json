@@ -1,0 +1,146 @@
+{
+  "league_id": "LEC",
+  "global_stats": {
+    "total_games": 383,
+    "avg_duration_sec": 33.6,
+    "blue_side_winrate": 0.57,
+    "red_side_winrate": 0.43,
+    "avg_kills_per_game": 13.94,
+    "avg_gold_at_15": 26420.35,
+    "top_picked": [
+      {
+        "champion": "Rumble",
+        "pick_count": 119,
+        "winrate": 0.59
+      },
+      {
+        "champion": "Xin Zhao",
+        "pick_count": 100,
+        "winrate": 0.5
+      },
+      {
+        "champion": "Ezreal",
+        "pick_count": 99,
+        "winrate": 0.44
+      },
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 96,
+        "winrate": 0.47
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 91,
+        "winrate": 0.45
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Orianna",
+        "ban_count": 212
+      },
+      {
+        "champion": "Nautilus",
+        "ban_count": 190
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 169
+      },
+      {
+        "champion": "Jayce",
+        "ban_count": 143
+      },
+      {
+        "champion": "Vi",
+        "ban_count": 142
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Fnatic",
+      "slug": "fnatic",
+      "logo_url": "/team/fnatic.png",
+      "number_of_games": 60,
+      "winrate": 0.42
+    },
+    {
+      "team_name": "G2 Esports",
+      "slug": "g2_esports",
+      "logo_url": "/team/g2_esports.png",
+      "number_of_games": 89,
+      "winrate": 0.71
+    },
+    {
+      "team_name": "GiantX",
+      "slug": "giantx",
+      "logo_url": "/team/giantx.png",
+      "number_of_games": 83,
+      "winrate": 0.48
+    },
+    {
+      "team_name": "Karmine Corp",
+      "slug": "karmine_corp",
+      "logo_url": "/team/karmine_corp.png",
+      "number_of_games": 104,
+      "winrate": 0.66
+    },
+    {
+      "team_name": "Karmine Corp Blue",
+      "slug": "karmine_corp_blue",
+      "logo_url": "/team/karmine_corp_blue.png",
+      "number_of_games": 11,
+      "winrate": 0.18
+    },
+    {
+      "team_name": "Los Ratones",
+      "slug": "los_ratones",
+      "logo_url": "/team/los_ratones.png",
+      "number_of_games": 11,
+      "winrate": 0.45
+    },
+    {
+      "team_name": "Movistar KOI",
+      "slug": "movistar_koi",
+      "logo_url": "/team/movistar_koi.png",
+      "number_of_games": 94,
+      "winrate": 0.54
+    },
+    {
+      "team_name": "Natus Vincere",
+      "slug": "natus_vincere",
+      "logo_url": "/team/natus_vincere.png",
+      "number_of_games": 75,
+      "winrate": 0.51
+    },
+    {
+      "team_name": "SK Gaming",
+      "slug": "sk_gaming",
+      "logo_url": "/team/sk_gaming.png",
+      "number_of_games": 52,
+      "winrate": 0.33
+    },
+    {
+      "team_name": "Shifters",
+      "slug": "shifters",
+      "logo_url": "/team/shifters.png",
+      "number_of_games": 54,
+      "winrate": 0.3
+    },
+    {
+      "team_name": "Team Heretics",
+      "slug": "team_heretics",
+      "logo_url": "/team/team_heretics.png",
+      "number_of_games": 55,
+      "winrate": 0.25
+    },
+    {
+      "team_name": "Team Vitality",
+      "slug": "team_vitality",
+      "logo_url": "/team/team_vitality.png",
+      "number_of_games": 78,
+      "winrate": 0.55
+    }
+  ]
+}

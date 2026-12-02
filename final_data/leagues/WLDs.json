@@ -1,0 +1,195 @@
+{
+  "league_id": "WLDs",
+  "global_stats": {
+    "total_games": 98,
+    "avg_duration_sec": 33.67,
+    "blue_side_winrate": 0.57,
+    "red_side_winrate": 0.43,
+    "avg_kills_per_game": 13.11,
+    "avg_gold_at_15": 26259.19,
+    "top_picked": [
+      {
+        "champion": "Lee Sin",
+        "pick_count": 30,
+        "winrate": 0.53
+      },
+      {
+        "champion": "Ezreal",
+        "pick_count": 29,
+        "winrate": 0.41
+      },
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 26,
+        "winrate": 0.54
+      },
+      {
+        "champion": "Rumble",
+        "pick_count": 26,
+        "winrate": 0.23
+      },
+      {
+        "champion": "Nautilus",
+        "pick_count": 25,
+        "winrate": 0.68
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Nocturne",
+        "ban_count": 69
+      },
+      {
+        "champion": "Vi",
+        "ban_count": 57
+      },
+      {
+        "champion": "Renata Glasc",
+        "ban_count": 54
+      },
+      {
+        "champion": "Cassiopeia",
+        "ban_count": 45
+      },
+      {
+        "champion": "Olaf",
+        "ban_count": 39
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Anyone's Legend",
+      "slug": "anyone's_legend",
+      "logo_url": "/team/anyone's_legend.png",
+      "number_of_games": 4,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "Bilibili Gaming",
+      "slug": "bilibili_gaming",
+      "logo_url": "/team/bilibili_gaming.png",
+      "number_of_games": 19,
+      "winrate": 0.74
+    },
+    {
+      "team_name": "CTBC Flying Oyster",
+      "slug": "ctbc_flying_oyster",
+      "logo_url": "/team/ctbc_flying_oyster.png",
+      "number_of_games": 5,
+      "winrate": 0.2
+    },
+    {
+      "team_name": "Cloud9",
+      "slug": "cloud9",
+      "logo_url": "/team/cloud9.png",
+      "number_of_games": 9,
+      "winrate": 0.33
+    },
+    {
+      "team_name": "Dplus Kia",
+      "slug": "dplus_kia",
+      "logo_url": "/team/dplus_kia.png",
+      "number_of_games": 7,
+      "winrate": 0.57
+    },
+    {
+      "team_name": "FURIA",
+      "slug": "furia",
+      "logo_url": "/team/furia.png",
+      "number_of_games": 11,
+      "winrate": 0.36
+    },
+    {
+      "team_name": "G2 Esports",
+      "slug": "g2_esports",
+      "logo_url": "/team/g2_esports.png",
+      "number_of_games": 5,
+      "winrate": 0.2
+    },
+    {
+      "team_name": "Gen.G",
+      "slug": "gen.g",
+      "logo_url": "/team/gen.g.png",
+      "number_of_games": 15,
+      "winrate": 0.73
+    },
+    {
+      "team_name": "Hanwha Life Esports",
+      "slug": "hanwha_life_esports",
+      "logo_url": "/team/hanwha_life_esports.png",
+      "number_of_games": 7,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "Invictus Gaming",
+      "slug": "invictus_gaming",
+      "logo_url": "/team/invictus_gaming.png",
+      "number_of_games": 13,
+      "winrate": 0.54
+    },
+    {
+      "team_name": "Karmine Corp",
+      "slug": "karmine_corp",
+      "logo_url": "/team/karmine_corp.png",
+      "number_of_games": 22,
+      "winrate": 0.68
+    },
+    {
+      "team_name": "LYON",
+      "slug": "lyon",
+      "logo_url": "/team/lyon.png",
+      "number_of_games": 14,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "LØS",
+      "slug": "løs",
+      "logo_url": "/team/løs.png",
+      "number_of_games": 10,
+      "winrate": 0.5
+    },
+    {
+      "team_name": "MVK Esports",
+      "slug": "mvk_esports",
+      "logo_url": "/team/mvk_esports.png",
+      "number_of_games": 13,
+      "winrate": 0.46
+    },
+    {
+      "team_name": "Movistar KOI",
+      "slug": "movistar_koi",
+      "logo_url": "/team/movistar_koi.png",
+      "number_of_games": 8,
+      "winrate": 0.25
+    },
+    {
+      "team_name": "T1",
+      "slug": "t1",
+      "logo_url": "/team/t1.png",
+      "number_of_games": 13,
+      "winrate": 0.62
+    },
+    {
+      "team_name": "Team Liquid",
+      "slug": "team_liquid",
+      "logo_url": "/team/team_liquid.png",
+      "number_of_games": 7,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "Team Secret Whales",
+      "slug": "team_secret_whales",
+      "logo_url": "/team/team_secret_whales.png",
+      "number_of_games": 4,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "Top Esports",
+      "slug": "top_esports",
+      "logo_url": "/team/top_esports.png",
+      "number_of_games": 10,
+      "winrate": 0.5
+    }
+  ]
+}

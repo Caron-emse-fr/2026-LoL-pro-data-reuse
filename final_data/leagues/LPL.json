@@ -1,0 +1,160 @@
+{
+  "league_id": "LPL",
+  "global_stats": {
+    "total_games": 686,
+    "avg_duration_sec": 32.44,
+    "blue_side_winrate": 0.52,
+    "red_side_winrate": 0.48,
+    "avg_kills_per_game": 14.57,
+    "avg_gold_at_15": 21453.17,
+    "top_picked": [
+      {
+        "champion": "Ryze",
+        "pick_count": 196,
+        "winrate": 0.52
+      },
+      {
+        "champion": "Rumble",
+        "pick_count": 178,
+        "winrate": 0.54
+      },
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 167,
+        "winrate": 0.5
+      },
+      {
+        "champion": "Ambessa",
+        "pick_count": 160,
+        "winrate": 0.51
+      },
+      {
+        "champion": "Ezreal",
+        "pick_count": 151,
+        "winrate": 0.54
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Orianna",
+        "ban_count": 453
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 293
+      },
+      {
+        "champion": "Nocturne",
+        "ban_count": 280
+      },
+      {
+        "champion": "Jarvan IV",
+        "ban_count": 242
+      },
+      {
+        "champion": "Jayce",
+        "ban_count": 232
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Anyone's Legend",
+      "slug": "anyone's_legend",
+      "logo_url": "/team/anyone's_legend.png",
+      "number_of_games": 138,
+      "winrate": 0.59
+    },
+    {
+      "team_name": "Bilibili Gaming",
+      "slug": "bilibili_gaming",
+      "logo_url": "/team/bilibili_gaming.png",
+      "number_of_games": 140,
+      "winrate": 0.71
+    },
+    {
+      "team_name": "EDward Gaming",
+      "slug": "edward_gaming",
+      "logo_url": "/team/edward_gaming.png",
+      "number_of_games": 78,
+      "winrate": 0.35
+    },
+    {
+      "team_name": "Invictus Gaming",
+      "slug": "invictus_gaming",
+      "logo_url": "/team/invictus_gaming.png",
+      "number_of_games": 124,
+      "winrate": 0.46
+    },
+    {
+      "team_name": "JD Gaming",
+      "slug": "jd_gaming",
+      "logo_url": "/team/jd_gaming.png",
+      "number_of_games": 147,
+      "winrate": 0.51
+    },
+    {
+      "team_name": "LGD Gaming",
+      "slug": "lgd_gaming",
+      "logo_url": "/team/lgd_gaming.png",
+      "number_of_games": 97,
+      "winrate": 0.45
+    },
+    {
+      "team_name": "LNG Esports",
+      "slug": "lng_esports",
+      "logo_url": "/team/lng_esports.png",
+      "number_of_games": 53,
+      "winrate": 0.55
+    },
+    {
+      "team_name": "Ninjas in Pyjamas",
+      "slug": "ninjas_in_pyjamas",
+      "logo_url": "/team/ninjas_in_pyjamas.png",
+      "number_of_games": 93,
+      "winrate": 0.58
+    },
+    {
+      "team_name": "Oh My God",
+      "slug": "oh_my_god",
+      "logo_url": "/team/oh_my_god.png",
+      "number_of_games": 34,
+      "winrate": 0.35
+    },
+    {
+      "team_name": "Team WE",
+      "slug": "team_we",
+      "logo_url": "/team/team_we.png",
+      "number_of_games": 132,
+      "winrate": 0.4
+    },
+    {
+      "team_name": "ThunderTalk Gaming",
+      "slug": "thundertalk_gaming",
+      "logo_url": "/team/thundertalk_gaming.png",
+      "number_of_games": 80,
+      "winrate": 0.33
+    },
+    {
+      "team_name": "Top Esports",
+      "slug": "top_esports",
+      "logo_url": "/team/top_esports.png",
+      "number_of_games": 131,
+      "winrate": 0.56
+    },
+    {
+      "team_name": "Ultra Prime",
+      "slug": "ultra_prime",
+      "logo_url": "/team/ultra_prime.png",
+      "number_of_games": 25,
+      "winrate": 0.36
+    },
+    {
+      "team_name": "Weibo Gaming",
+      "slug": "weibo_gaming",
+      "logo_url": "/team/weibo_gaming.png",
+      "number_of_games": 100,
+      "winrate": 0.47
+    }
+  ]
+}

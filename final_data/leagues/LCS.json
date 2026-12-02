@@ -1,0 +1,118 @@
+{
+  "league_id": "LCS",
+  "global_stats": {
+    "total_games": 260,
+    "avg_duration_sec": 32.73,
+    "blue_side_winrate": 0.55,
+    "red_side_winrate": 0.45,
+    "avg_kills_per_game": 12.92,
+    "avg_gold_at_15": 26133.12,
+    "top_picked": [
+      {
+        "champion": "Ezreal",
+        "pick_count": 71,
+        "winrate": 0.61
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 71,
+        "winrate": 0.45
+      },
+      {
+        "champion": "Rumble",
+        "pick_count": 70,
+        "winrate": 0.5
+      },
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 64,
+        "winrate": 0.53
+      },
+      {
+        "champion": "Gnar",
+        "pick_count": 57,
+        "winrate": 0.53
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Nocturne",
+        "ban_count": 142
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 115
+      },
+      {
+        "champion": "Cassiopeia",
+        "ban_count": 114
+      },
+      {
+        "champion": "Orianna",
+        "ban_count": 114
+      },
+      {
+        "champion": "Jarvan IV",
+        "ban_count": 94
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Cloud9",
+      "slug": "cloud9",
+      "logo_url": "/team/cloud9.png",
+      "number_of_games": 78,
+      "winrate": 0.62
+    },
+    {
+      "team_name": "Dignitas",
+      "slug": "dignitas",
+      "logo_url": "/team/dignitas.png",
+      "number_of_games": 41,
+      "winrate": 0.2
+    },
+    {
+      "team_name": "Disguised",
+      "slug": "disguised",
+      "logo_url": "/team/disguised.png",
+      "number_of_games": 47,
+      "winrate": 0.3
+    },
+    {
+      "team_name": "FlyQuest",
+      "slug": "flyquest",
+      "logo_url": "/team/flyquest.png",
+      "number_of_games": 70,
+      "winrate": 0.47
+    },
+    {
+      "team_name": "LYON",
+      "slug": "lyon",
+      "logo_url": "/team/lyon.png",
+      "number_of_games": 82,
+      "winrate": 0.7
+    },
+    {
+      "team_name": "Sentinels",
+      "slug": "sentinels",
+      "logo_url": "/team/sentinels.png",
+      "number_of_games": 66,
+      "winrate": 0.44
+    },
+    {
+      "team_name": "Shopify Rebellion",
+      "slug": "shopify_rebellion",
+      "logo_url": "/team/shopify_rebellion.png",
+      "number_of_games": 59,
+      "winrate": 0.34
+    },
+    {
+      "team_name": "Team Liquid",
+      "slug": "team_liquid",
+      "logo_url": "/team/team_liquid.png",
+      "number_of_games": 77,
+      "winrate": 0.66
+    }
+  ]
+}

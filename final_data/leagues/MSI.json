@@ -1,0 +1,139 @@
+{
+  "league_id": "MSI",
+  "global_stats": {
+    "total_games": 71,
+    "avg_duration_sec": 32.54,
+    "blue_side_winrate": 0.66,
+    "red_side_winrate": 0.34,
+    "avg_kills_per_game": 16.63,
+    "avg_gold_at_15": 26685.73,
+    "top_picked": [
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 19,
+        "winrate": 0.63
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 19,
+        "winrate": 0.42
+      },
+      {
+        "champion": "Ezreal",
+        "pick_count": 18,
+        "winrate": 0.61
+      },
+      {
+        "champion": "Lee Sin",
+        "pick_count": 17,
+        "winrate": 0.59
+      },
+      {
+        "champion": "Gnar",
+        "pick_count": 16,
+        "winrate": 0.62
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Poppy",
+        "ban_count": 41
+      },
+      {
+        "champion": "Vi",
+        "ban_count": 38
+      },
+      {
+        "champion": "Jayce",
+        "ban_count": 37
+      },
+      {
+        "champion": "Orianna",
+        "ban_count": 34
+      },
+      {
+        "champion": "Akali",
+        "ban_count": 32
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Bilibili Gaming",
+      "slug": "bilibili_gaming",
+      "logo_url": "/team/bilibili_gaming.png",
+      "number_of_games": 17,
+      "winrate": 0.65
+    },
+    {
+      "team_name": "Deep Cross Gaming",
+      "slug": "deep_cross_gaming",
+      "logo_url": "/team/deep_cross_gaming.png",
+      "number_of_games": 6,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "FURIA",
+      "slug": "furia",
+      "logo_url": "/team/furia.png",
+      "number_of_games": 6,
+      "winrate": 0.0
+    },
+    {
+      "team_name": "G2 Esports",
+      "slug": "g2_esports",
+      "logo_url": "/team/g2_esports.png",
+      "number_of_games": 15,
+      "winrate": 0.4
+    },
+    {
+      "team_name": "Hanwha Life Esports",
+      "slug": "hanwha_life_esports",
+      "logo_url": "/team/hanwha_life_esports.png",
+      "number_of_games": 20,
+      "winrate": 0.65
+    },
+    {
+      "team_name": "Karmine Corp",
+      "slug": "karmine_corp",
+      "logo_url": "/team/karmine_corp.png",
+      "number_of_games": 9,
+      "winrate": 0.33
+    },
+    {
+      "team_name": "LYON",
+      "slug": "lyon",
+      "logo_url": "/team/lyon.png",
+      "number_of_games": 17,
+      "winrate": 0.65
+    },
+    {
+      "team_name": "T1",
+      "slug": "t1",
+      "logo_url": "/team/t1.png",
+      "number_of_games": 21,
+      "winrate": 0.71
+    },
+    {
+      "team_name": "Team Liquid",
+      "slug": "team_liquid",
+      "logo_url": "/team/team_liquid.png",
+      "number_of_games": 12,
+      "winrate": 0.5
+    },
+    {
+      "team_name": "Team Secret Whales",
+      "slug": "team_secret_whales",
+      "logo_url": "/team/team_secret_whales.png",
+      "number_of_games": 10,
+      "winrate": 0.3
+    },
+    {
+      "team_name": "Top Esports",
+      "slug": "top_esports",
+      "logo_url": "/team/top_esports.png",
+      "number_of_games": 9,
+      "winrate": 0.33
+    }
+  ]
+}

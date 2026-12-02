@@ -1,0 +1,118 @@
+{
+  "league_id": "LCP",
+  "global_stats": {
+    "total_games": 283,
+    "avg_duration_sec": 32.46,
+    "blue_side_winrate": 0.55,
+    "red_side_winrate": 0.45,
+    "avg_kills_per_game": 14.81,
+    "avg_gold_at_15": 26498.17,
+    "top_picked": [
+      {
+        "champion": "Rumble",
+        "pick_count": 74,
+        "winrate": 0.61
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 74,
+        "winrate": 0.61
+      },
+      {
+        "champion": "Jarvan IV",
+        "pick_count": 68,
+        "winrate": 0.53
+      },
+      {
+        "champion": "K'Sante",
+        "pick_count": 63,
+        "winrate": 0.4
+      },
+      {
+        "champion": "Xin Zhao",
+        "pick_count": 59,
+        "winrate": 0.47
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Nocturne",
+        "ban_count": 168
+      },
+      {
+        "champion": "Orianna",
+        "ban_count": 129
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 104
+      },
+      {
+        "champion": "Akali",
+        "ban_count": 91
+      },
+      {
+        "champion": "Nautilus",
+        "ban_count": 90
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "CTBC Flying Oyster",
+      "slug": "ctbc_flying_oyster",
+      "logo_url": "/team/ctbc_flying_oyster.png",
+      "number_of_games": 79,
+      "winrate": 0.47
+    },
+    {
+      "team_name": "Deep Cross Gaming",
+      "slug": "deep_cross_gaming",
+      "logo_url": "/team/deep_cross_gaming.png",
+      "number_of_games": 91,
+      "winrate": 0.53
+    },
+    {
+      "team_name": "DetonatioN FocusMe",
+      "slug": "detonation_focusme",
+      "logo_url": "/team/detonation_focusme.png",
+      "number_of_games": 46,
+      "winrate": 0.15
+    },
+    {
+      "team_name": "Fukuoka SoftBank HAWKS gaming",
+      "slug": "fukuoka_softbank_hawks_gaming",
+      "logo_url": "/team/fukuoka_softbank_hawks_gaming.png",
+      "number_of_games": 60,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "GAM Esports",
+      "slug": "gam_esports",
+      "logo_url": "/team/gam_esports.png",
+      "number_of_games": 73,
+      "winrate": 0.55
+    },
+    {
+      "team_name": "Ground Zero Gaming",
+      "slug": "ground_zero_gaming",
+      "logo_url": "/team/ground_zero_gaming.png",
+      "number_of_games": 63,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "MVK Esports",
+      "slug": "mvk_esports",
+      "logo_url": "/team/mvk_esports.png",
+      "number_of_games": 75,
+      "winrate": 0.47
+    },
+    {
+      "team_name": "Team Secret Whales",
+      "slug": "team_secret_whales",
+      "logo_url": "/team/team_secret_whales.png",
+      "number_of_games": 79,
+      "winrate": 0.8
+    }
+  ]
+}

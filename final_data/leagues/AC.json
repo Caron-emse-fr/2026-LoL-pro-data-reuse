@@ -1,0 +1,90 @@
+{
+  "league_id": "AC",
+  "global_stats": {
+    "total_games": 19,
+    "avg_duration_sec": 33.68,
+    "blue_side_winrate": 0.42,
+    "red_side_winrate": 0.58,
+    "avg_kills_per_game": 14.11,
+    "avg_gold_at_15": 26287.87,
+    "top_picked": [
+      {
+        "champion": "Corki",
+        "pick_count": 6,
+        "winrate": 0.83
+      },
+      {
+        "champion": "Rumble",
+        "pick_count": 6,
+        "winrate": 0.17
+      },
+      {
+        "champion": "Nami",
+        "pick_count": 5,
+        "winrate": 0.8
+      },
+      {
+        "champion": "Pantheon",
+        "pick_count": 5,
+        "winrate": 0.6
+      },
+      {
+        "champion": "Ryze",
+        "pick_count": 5,
+        "winrate": 0.6
+      }
+    ],
+    "top_banned": [
+      {
+        "champion": "Orianna",
+        "ban_count": 17
+      },
+      {
+        "champion": "Ziggs",
+        "ban_count": 14
+      },
+      {
+        "champion": "Akali",
+        "ban_count": 10
+      },
+      {
+        "champion": "Varus",
+        "ban_count": 10
+      },
+      {
+        "champion": "Ashe",
+        "ban_count": 9
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_name": "Cloud9",
+      "slug": "cloud9",
+      "logo_url": "/team/cloud9.png",
+      "number_of_games": 14,
+      "winrate": 0.43
+    },
+    {
+      "team_name": "FURIA",
+      "slug": "furia",
+      "logo_url": "/team/furia.png",
+      "number_of_games": 8,
+      "winrate": 1.0
+    },
+    {
+      "team_name": "RED Canids",
+      "slug": "red_canids",
+      "logo_url": "/team/red_canids.png",
+      "number_of_games": 7,
+      "winrate": 0.29
+    },
+    {
+      "team_name": "Sentinels",
+      "slug": "sentinels",
+      "logo_url": "/team/sentinels.png",
+      "number_of_games": 9,
+      "winrate": 0.33
+    }
+  ]
+}
