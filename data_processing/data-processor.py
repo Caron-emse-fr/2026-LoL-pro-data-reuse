@@ -47,17 +47,17 @@ def rename_files():
         print(f"Renamed {file.name} to {new_name}")
 
 def create_league_json():
-    dossier = Path(__file__).resolve().parent
-    df_team = pd.read_csv(dossier / 'chaincc-teams-2026-T1.csv')
+    dossier = Path(__file__).resolve().parent.parent
+    df_team = pd.read_csv(dossier / 'data_processing/chaincc-teams-2026-T1.csv')
 
-    with open(dossier / '\\Users\\romai\\OneDrive\\Documents\\Majeure - Informatique\\Data interoperability\\Practical Work 2\\4 - Reuse of opendata\\schemas\\league.schema.json', 'r', encoding='utf-8') as f:
+    with open(dossier / 'schemas/league.schema.json', 'r', encoding='utf-8') as f:
             schema = json.load(f)
 
     for league, df_league in df_team.groupby('league'):
         total_games = len(df_league)//2 # Each game has two entries (one for each team)
         avg_duration_sec = round(float(df_league['gamelength'].mean()/60), 2)
         avg_kills_per_game = round(float(df_league['teamkills'].mean()), 2)
-        avg_gold_at_15 = round(float(df_league['goldat15'].mean()), 2)
+        avg_gold_at_15 = round(float(df_league[df_league['result'] == True]['golddiffat15'].mean()), 2)
         blue_side_winrate = round(float(len(df_league[(df_league['side'] == 'Blue') & (df_league['result'] == True)])) / total_games, 2)
         red_side_winrate = round(1.0 - blue_side_winrate, 2)
         picks_melted = df_league.melt(id_vars=['result'], value_vars=['pick1', 'pick2', 'pick3', 'pick4', 'pick5'], value_name='champion').dropna(subset=['champion'])
@@ -110,7 +110,7 @@ def create_league_json():
             "teams": teams_list
         }
         validate(instance=league_data, schema=schema)
-        output_file = dossier / f"{league}.json"
+        output_file = dossier / f"final_data/leagues/{league}.json"
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(league_data, f, ensure_ascii=False, indent=2)
 
