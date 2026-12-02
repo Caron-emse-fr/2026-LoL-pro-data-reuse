@@ -116,5 +116,77 @@ def create_league_json():
 
         print(f"Fichier généré et validé : {output_file.name}")
         
+def create_team_json():
+    dossier = Path(__file__).resolve().parent.parent
+    df_team = pd.read_csv(dossier / 'data_processing/chaincc-teams-2026-T1.csv')
+    df_players = pd.read_csv(dossier / 'data_processing/chaincc-players-2026-T1.csv')
 
-create_league_json()
+    ROLE_ORDER = {"top": 0, "jng": 1, "mid": 2, "bot": 3, "sup": 4}
+
+    with open(dossier / 'schemas/team.schema.json', 'r', encoding='utf-8') as f:
+            schema = json.load(f)
+    for team_name, df_team_group in df_team.groupby('team_name'):
+        slug = team_name.replace(" ", "_").replace("-", "_").lower()
+        logo_url = f"/team/{slug}.png"
+        team_data={
+            "team_name": team_name,
+            "slug": slug,
+            "logo_url": logo_url,
+            "competitions": {}
+        }
+        for league, df_league in df_team_group.groupby('league'):
+            df_player_league= df_players[(df_players['team_name'] == team_name) & (df_players['league'] == league)]
+            roster = []
+            for playername, df_player in df_player_league.groupby('playername'):
+                position = df_player['position'].iloc[0]
+                games_played = int(len(df_player))
+                kills_sum = int(df_player['kills'].sum())
+                deaths_sum = int(df_player['deaths'].sum())
+                assists_sum = int(df_player['assists'].sum())
+                kda_ratio = round((kills_sum+ assists_sum)/ max(1, deaths_sum), 2)
+
+                top_picks_df= df_player.groupby('champion', as_index=False).agg(games=('champion', 'count'), wins=('result', 'sum')).sort_values(by=['games', 'wins'], ascending=False).head(5)
+                top_picks = [
+                    {
+                        "champion": str(row['champion']),
+                        "games": int(row['games']),
+                        "winrate": round(float(row['wins'] / row['games']) * 100, 2)
+                    }
+                    for _, row in top_picks_df.iterrows()
+                ]
+                roster.append({
+                    "playername": str(playername),
+                    "position": str(position),
+                    "games_played": games_played,
+                    "kda_ratio": float(kda_ratio),
+                    "total_kda": {
+                        "kills": kills_sum,
+                        "deaths": deaths_sum,
+                        "assists": assists_sum
+                    },
+                    "avg_kda": {
+                        "kills": round(float(df_player['kills'].mean()), 2),
+                        "deaths": round(float(df_player['deaths'].mean()), 2),
+                        "assists": round(float(df_player['assists'].mean()), 2)
+                    },
+                    "top_picks": top_picks
+                })
+            roster.sort(key=lambda p: (ROLE_ORDER.get(p["position"], 99), -p["games_played"]))
+            if team_name == "Karmine Corp":
+                print(f"Roster for {team_name} in league {league}:")
+                print(roster)
+                print("\n")
+            splits=[]
+            for split_name, df_split in df_league.groupby('split'):
+                splits.append({
+                     "split_name": str(split_name),
+                     "series":[]
+                })
+            team_data["competitions"][str(league)] = {
+                "roster": roster,
+                "splits": splits
+            }
+
+
+            
+create_team_json()

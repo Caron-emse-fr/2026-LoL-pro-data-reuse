@@ -85,6 +85,38 @@
       z-index: 10;
     }
 
+    .league-button-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      width: 95%;
+      max-width: 1100px;
+      margin: 0 auto 24px;
+    }
+
+    .league-selection-button {
+      min-height: 52px;
+      padding: 12px 16px;
+      border: 1px solid #c89b3c;
+      border-radius: 6px;
+      background-color: #0a323c;
+      color: #f0e6d2;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .league-selection-button:hover {
+      background-color: #c89b3c;
+      color: #091428;
+    }
+
+    .league-selection-button:focus-visible {
+      outline: 3px solid #ffffff;
+      outline-offset: 2px;
+    }
+
     /* VUE 2 : Page normale pleine largeur sans encart */
     #league-view {
       display: none; /* Caché au départ */
@@ -189,6 +221,11 @@
     }
 
     @media (max-width: 600px) {
+      .league-selection-button {
+        min-height: 56px;
+        padding: 14px 10px;
+      }
+
       #league-view {
         padding: 16px;
       }
@@ -262,6 +299,8 @@
       </button>
 
     </div>
+    <h3>Or if you can't access the map:</h3>
+    <div id="league-button-list" class="league-button-list" role="group" aria-label="Choose a league"></div>
   </div>
 
   <!-- VUE 2 : PAGE DE LA LIGUE -->
@@ -282,6 +321,7 @@
     const leagueError = document.getElementById('league-error');
     const backBtn = document.getElementById('back-btn');
     const pins = document.querySelectorAll('.map-pin');
+    const leagueButtonList = document.getElementById('league-button-list');
 
     const teamLogoFiles = {
       cloud9: 'cloud9_kia.png',
@@ -302,6 +342,16 @@
       if (text !== undefined) element.textContent = text;
       return element;
     }
+
+    pins.forEach(pin => {
+      const button = createElement('button', 'league-selection-button', pin.dataset.league);
+      button.type = 'button';
+      button.dataset.league = pin.dataset.league;
+      button.dataset.file = pin.dataset.file;
+      leagueButtonList.appendChild(button);
+    });
+
+    const leagueSelectors = document.querySelectorAll('.map-pin, .league-selection-button');
 
     function addSection(title, items, renderItem) {
       const section = createElement('section', 'league-section');
@@ -395,10 +445,10 @@
       });
     }
 
-    pins.forEach(pin => {
-      pin.addEventListener('click', async () => {
-        const name = pin.dataset.league;
-        const filename = pin.dataset.file;
+    leagueSelectors.forEach(selector => {
+      selector.addEventListener('click', async () => {
+        const name = selector.dataset.league;
+        const filename = selector.dataset.file;
         leagueName.textContent = name;
         leagueContent.replaceChildren();
         leagueError.hidden = true;
