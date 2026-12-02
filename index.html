@@ -246,7 +246,7 @@
       </button>
 
       <button class="map-pin" style="top: 31.8%; left: 48.2%;" data-id="ewc" data-league="EWC" data-file="EWC.json" title="EWC">
-        <img src="assets/logos/600px-Esports_World_cup_2026_lightmode.png" alt="EWC" class="invert-logo">
+        <img src="assets/logos/600px-Esports_World_Cup_2026_lightmode.png" alt="EWC" class="invert-logo">
       </button>
 
       <button class="map-pin" style="top: 35.8%; left: 78.2%;" data-id="demacia_cup" data-league="Demacia Cup (2026)" data-file="DCGI.json" title="Demacia Cup">
@@ -2163,7 +2163,7 @@
         const card = createElement('article', 'team-card');
         const logoFile = teamLogoFiles[team.slug] || `${team.slug}.png`;
         const logo = createElement('img', 'team-logo');
-        logo.src = `assets/team/${encodeURIComponent(logoFile)}`;
+        logo.setAttribute('src', `assets/team/${logoFile}`);
         logo.alt = `${team.team_name || 'Team'} logo`;
         logo.loading = 'lazy';
         card.appendChild(logo);
