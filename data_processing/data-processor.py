@@ -186,7 +186,3 @@ def create_team_json():
                 "roster": roster,
                 "splits": splits
             }
-
-
-            
-create_team_json()

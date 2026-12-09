@@ -234,6 +234,40 @@
         font-size: 2rem;
       }
     }
+    .site-footer {
+      width: 95%;
+      max-width: 1100px;
+      margin-top: 36px;
+      padding: 18px 20px 10px;
+      border-top: 1px solid rgba(200, 155, 60, 0.35);
+      text-align: center;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: #a09b8c;
+    }
+
+    .site-footer p {
+      margin: 6px 0;
+    }
+
+    .site-footer a {
+      color: #c89b3c;
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(200, 155, 60, 0.6);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .site-footer a:hover {
+      color: #f0e6d2;
+      border-bottom-color: #f0e6d2;
+    }
+
+    .site-footer .riot-disclaimer {
+      font-size: 0.78rem;
+      color: #7e7a6e;
+      max-width: 850px;
+      margin: 10px auto 0;
+    }
   </style>
 </head>
 <body>
@@ -312,6 +346,25 @@
     <p id="league-error" role="alert" hidden></p>
     <main id="league-content" class="league-content" aria-live="polite"></main>
   </div>
+
+  <footer class="site-footer">
+    <p>
+      Created by <a href="https://github.com/Caron-emse-fr" target="_blank" rel="noopener noreferrer">Caron</a> 
+      · <a href="https://github.com/Caron-emse-fr/2026-LoL-pro-data-reuse" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
+    </p>
+    <p>
+    <p>
+      <strong>Open Data Reuse:</strong> Match statistics provided by 
+      <a href="https://chaincc.lol/free/data" target="_blank" rel="noopener noreferrer">chaincc.lol</a>, 
+      licensed under 
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+    </p>
+    <p class="riot-disclaimer">
+      This project isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games 
+      or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all 
+      associated properties are trademarks or registered trademarks of Riot Games, Inc.
+    </p>
+  </footer>
 
   <script>
     const mapView = document.getElementById('map-view');
