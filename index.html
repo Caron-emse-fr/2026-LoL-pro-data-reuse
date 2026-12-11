@@ -207,6 +207,15 @@
       color: #f0e6d2;
     }
 
+    .champion-card-icon {
+      display: block;
+      width: 52px;
+      height: 52px;
+      margin-bottom: 8px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
     .team-logo {
       display: block;
       width: 72px;
@@ -245,6 +254,39 @@
 
     #team-subtitle {
       text-align: center;
+    }
+
+    .competition-logo {
+      display: block;
+      width: auto;
+      max-width: 180px;
+      height: 64px;
+      margin: 0 auto;
+      object-fit: contain;
+    }
+
+    .competition-logo.invert-logo {
+      filter: invert(1);
+    }
+
+    .player-picks {
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .player-pick {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .player-pick img {
+      flex: 0 0 36px;
+      width: 36px;
+      height: 36px;
+      object-fit: cover;
+      border-radius: 4px;
     }
 
     .team-detail-content {
@@ -291,6 +333,104 @@
       margin-top: 12px;
       padding: 12px;
       background: rgba(9, 20, 40, 0.6);
+    }
+
+    .position-icon {
+      display: block;
+      width: 40px;
+      height: 40px;
+      margin: 8px 0;
+      object-fit: contain;
+    }
+
+    .split-dropdown {
+      margin-top: 12px;
+      border: 1px solid rgba(200, 155, 60, 0.4);
+      border-radius: 6px;
+      padding: 12px;
+      background: rgba(9, 20, 40, 0.3);
+    }
+
+    .split-dropdown summary {
+      color: #c89b3c;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .split-dropdown > .match-list {
+      margin-top: 14px;
+    }
+
+    .split-dropdown summary:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 3px;
+    }
+
+    .game-result {
+      margin: 8px 0;
+      font-weight: bold;
+    }
+
+    .game-result.victory {
+      color: #69b5ff;
+    }
+
+    .game-result.defeat {
+      color: #ff8585;
+    }
+
+    .game-picks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .game-ban-section {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(200, 155, 60, 0.35);
+    }
+
+    .game-ban-section h4 {
+      margin: 0 0 8px;
+      color: #c89b3c;
+    }
+
+    .pick-team-label {
+      display: block;
+      margin-bottom: 6px;
+      color: #c9c1b2;
+      font-size: 0.9rem;
+    }
+
+    .champion-picks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .champion-pick {
+      flex: 0 0 68px;
+      width: 68px;
+      text-align: center;
+      font-size: 0.68rem;
+      line-height: 1.15;
+      white-space: normal;
+      word-break: normal;
+    }
+
+    .champion-pick img {
+      display: block;
+      width: 40px;
+      height: 40px;
+      margin: 0 auto 3px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .champion-ban img {
+      border: 2px solid #df6666;
     }
 
     #league-error {
@@ -490,6 +630,18 @@
       team_secret: 'team_secret_whales.png'
     };
 
+    const positionIconNames = {
+      top: 'top',
+      jng: 'jungle',
+      jungle: 'jungle',
+      mid: 'middle',
+      bot: 'bottom',
+      adc: 'bottom',
+      sup: 'utility',
+      support: 'utility',
+      utility: 'utility'
+    };
+
     const numberFormat = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
     const percentFormat = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
 
@@ -550,7 +702,8 @@
 
       addSection('Top picked champions', stats.top_picked || [], champion => {
         const card = createElement('article', 'champion-card');
-        card.appendChild(createElement('h3', '', champion.champion || 'Unknown champion'));
+        const championName = champion.champion || 'Unknown champion';
+        card.appendChild(createChampionIcon(championName, 'champion-card-icon'));
         const count = champion.pick_count ?? champion.count;
         if (count !== undefined) {
           card.appendChild(createElement('p', 'stat-detail', `Picks: ${numberFormat.format(count)}`));
@@ -567,7 +720,8 @@
 
       addSection('Top banned champions', stats.top_banned || [], champion => {
         const card = createElement('article', 'champion-card');
-        card.appendChild(createElement('h3', '', champion.champion || 'Unknown champion'));
+        const championName = champion.champion || 'Unknown champion';
+        card.appendChild(createChampionIcon(championName, 'champion-card-icon'));
         const count = champion.ban_count ?? champion.count;
         if (count !== undefined) {
           card.appendChild(createElement('p', 'stat-detail', `Bans: ${numberFormat.format(count)}`));
@@ -615,7 +769,49 @@
       return `${minutes}:${remainingSeconds}`;
     }
 
-    function displayTeam(competition) {
+    function championAssetName(champion) {
+      return `${champion
+        .toLowerCase()
+        .replace(/['’]/g, '')
+        .replace(/\./g, '')
+        .replace(/\s+/g, '_')}.png`;
+    }
+
+    function createChampionIcon(champion, className) {
+      const icon = createElement('img', className);
+      icon.src = `assets/champions/${championAssetName(champion)}`;
+      icon.alt = `${champion} icon`;
+      icon.title = champion;
+      icon.loading = 'lazy';
+      return icon;
+    }
+
+    function addChampionIcons(container, label, champions, isBan = false) {
+      if (!Array.isArray(champions) || (!champions.length && !isBan)) return;
+
+      const teamPicks = createElement('div', 'pick-team');
+      teamPicks.appendChild(createElement('span', 'pick-team-label', label));
+      const pickList = createElement('div', 'champion-picks');
+      if (champions.length) {
+        champions.forEach(champion => {
+          const pick = createElement('div', `champion-pick${isBan ? ' champion-ban' : ''}`);
+          const icon = createElement('img');
+          icon.src = `assets/champions/${championAssetName(champion)}`;
+          icon.alt = champion;
+          icon.title = champion;
+          icon.loading = 'lazy';
+          pick.appendChild(icon);
+          pick.appendChild(createElement('span', '', champion));
+          pickList.appendChild(pick);
+        });
+      } else {
+        pickList.appendChild(createElement('span', 'stat-detail', 'No bans recorded.'));
+      }
+      teamPicks.appendChild(pickList);
+      container.appendChild(teamPicks);
+    }
+
+    function displayTeam(competition, teamDisplayName) {
       const roster = Array.isArray(competition.roster) ? competition.roster : [];
       const playerSection = createElement('section', 'league-section');
       playerSection.appendChild(createElement('h2', '', 'Player statistics'));
@@ -626,7 +822,14 @@
         card.appendChild(createElement('h3', '', player.playername || 'Unknown player'));
 
         if (player.position) {
-          card.appendChild(createElement('p', 'stat-detail', `Position: ${player.position}`));
+          const position = positionIconNames[player.position.toLowerCase()];
+          if (position) {
+            const positionIcon = createElement('img', 'position-icon');
+            positionIcon.src = `assets/position/icon-position-${position}.png`;
+            positionIcon.alt = `${player.position} position`;
+            positionIcon.title = `${player.position} position`;
+            card.appendChild(positionIcon);
+          }
         }
         if (player.games_played !== undefined) {
           card.appendChild(createElement(
@@ -660,16 +863,21 @@
         }
         if (Array.isArray(player.top_picks) && player.top_picks.length) {
           card.appendChild(createElement('p', 'stat-detail', 'Top champions'));
-          const picksList = createElement('ul', 'stat-detail');
+          const picksList = createElement('div', 'player-picks');
           player.top_picks.forEach(pick => {
             const details = [];
             if (pick.games !== undefined) details.push(`${numberFormat.format(pick.games)} games`);
             if (pick.winrate !== undefined) details.push(`${numberFormat.format(pick.winrate)}% win rate`);
-            picksList.appendChild(createElement(
-              'li',
-              '',
-              `${pick.champion || 'Unknown champion'}${details.length ? ` (${details.join(', ')})` : ''}`
-            ));
+            const championName = pick.champion || 'Unknown champion';
+            const pickRow = createElement('div', 'player-pick');
+            const championIcon = createElement('img');
+            championIcon.src = `assets/champions/${championAssetName(championName)}`;
+            championIcon.alt = championName;
+            championIcon.title = championName;
+            championIcon.loading = 'lazy';
+            pickRow.appendChild(championIcon);
+            pickRow.appendChild(createElement('span', 'stat-detail', details.join(' · ')));
+            picksList.appendChild(pickRow);
           });
           card.appendChild(picksList);
         }
@@ -689,8 +897,9 @@
       let seriesCount = 0;
 
       splits.forEach(split => {
-        const splitSection = createElement('section', 'league-section');
-        splitSection.appendChild(createElement('h3', '', split.split_name || 'Matches'));
+        const splitSection = createElement('details', 'split-dropdown');
+        const splitSummary = createElement('summary', '', split.split_name || 'Matches');
+        splitSection.appendChild(splitSummary);
         const matchList = createElement('div', 'match-list');
 
         (Array.isArray(split.series) ? split.series : []).forEach(series => {
@@ -704,12 +913,49 @@
           const result = won ? 'Won' : 'Lost';
           const date = series.date ? ` · ${series.date}` : '';
           const playoff = series.is_playoffs ? ' · Playoffs' : '';
-          card.appendChild(createElement('p', 'stat-detail', `${result}${date}${playoff}`));
+          card.appendChild(createElement('p', 'stat-detail', `Series: ${result}${date}${playoff}`));
 
           (Array.isArray(series.games) ? series.games : []).forEach(game => {
             const gameCard = createElement('div', 'game-card');
             const gameNumber = game.game_number === undefined ? '' : `Game ${game.game_number}`;
             gameCard.appendChild(createElement('strong', '', gameNumber || 'Game'));
+            const gameWon = game.win === true;
+            gameCard.appendChild(createElement(
+              'p',
+              `game-result ${gameWon ? 'victory' : 'defeat'}`,
+              gameWon ? 'Victory' : 'Defeat'
+            ));
+
+            const picks = createElement('div', 'game-picks');
+            const opponentName = series.opponent && series.opponent.team_name
+              ? series.opponent.team_name
+              : 'Opponent';
+            addChampionIcons(picks, teamDisplayName || 'Your team', game.picks && game.picks.team);
+            addChampionIcons(picks, opponentName, game.picks && game.picks.opponent);
+            if (picks.childElementCount) gameCard.appendChild(picks);
+
+            const banSection = createElement('section', 'game-ban-section');
+            banSection.appendChild(createElement('h4', '', 'Bans'));
+            const banTeams = createElement('div', 'game-picks');
+            addChampionIcons(
+              banTeams,
+              teamDisplayName || 'Your team',
+              game.bans && game.bans.team,
+              true
+            );
+            addChampionIcons(
+              banTeams,
+              opponentName,
+              game.bans && game.bans.opponent,
+              true
+            );
+            if (banTeams.childElementCount) {
+              banSection.appendChild(banTeams);
+            } else {
+              banSection.appendChild(createElement('p', 'stat-detail', 'No bans recorded.'));
+            }
+            gameCard.appendChild(banSection);
+
             const gameDetails = [];
             if (game.duration_sec !== undefined) gameDetails.push(`Duration: ${formatDuration(game.duration_sec)}`);
             if (game.side) gameDetails.push(`Side: ${game.side}`);
@@ -739,7 +985,20 @@
       teamView.style.display = 'flex';
       leagueView.style.display = 'none';
       teamName.textContent = teamSlug;
-      teamSubtitle.textContent = `${selectedLeagueName} · ${selectedCompetitionId}`;
+      teamSubtitle.replaceChildren();
+      const competitionPin = Array.from(pins).find(
+        pin => pin.dataset.file === `${selectedCompetitionId}.json`
+      );
+      const competitionLogoSource = competitionPin && competitionPin.querySelector('img');
+      if (competitionLogoSource) {
+        const competitionLogo = createElement('img', 'competition-logo');
+        competitionLogo.src = competitionLogoSource.getAttribute('src');
+        competitionLogo.alt = `${selectedLeagueName} competition logo`;
+        if (competitionLogoSource.classList.contains('invert-logo')) {
+          competitionLogo.classList.add('invert-logo');
+        }
+        teamSubtitle.appendChild(competitionLogo);
+      }
       teamContent.replaceChildren();
       teamError.hidden = true;
       teamError.textContent = '';
@@ -758,7 +1017,7 @@
         }
 
         teamName.textContent = teamData.team_name || teamSlug;
-        displayTeam(competition);
+        displayTeam(competition, teamData.team_name || teamSlug);
       } catch (error) {
         console.error(`Unable to load team data for ${teamSlug}.`, error);
         teamError.textContent = `Unable to load ${teamSlug} data for ${selectedCompetitionId}. Check the team JSON file and try again.`;
