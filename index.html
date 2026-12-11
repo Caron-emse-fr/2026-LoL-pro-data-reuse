@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/favicon-32x32.png">
   <title>LoL Esports - Year 2026 summary</title>
   <style>
     * {
@@ -665,6 +666,13 @@
     function addSection(title, items, renderItem) {
       const section = createElement('section', 'league-section');
       section.appendChild(createElement('h2', '', title));
+      if (title === 'Teams') {
+        section.appendChild(createElement(
+          'p',
+          'stat-detail',
+          'Click on any team to have more informations'
+        ));
+      }
       const grid = createElement('div', title === 'Teams' ? 'team-grid' : 'champion-grid');
       items.forEach(item => grid.appendChild(renderItem(item)));
       section.appendChild(grid);
