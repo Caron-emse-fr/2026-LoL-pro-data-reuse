@@ -215,7 +215,90 @@
       object-fit: contain;
     }
 
+    .team-card {
+      width: 100%;
+      color: inherit;
+      text-align: left;
+      font: inherit;
+      cursor: pointer;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .team-card:hover,
+    .team-card:focus-visible {
+      border-color: #f0e6d2;
+      background-color: rgba(10, 50, 60, 1);
+    }
+
+    #team-view {
+      display: none;
+      width: 100%;
+      min-height: calc(100vh - 30px);
+      padding: 20px 40px;
+      flex-direction: column;
+    }
+
+    #team-name {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    #team-subtitle {
+      text-align: center;
+    }
+
+    .team-detail-content {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .player-card,
+    .match-card,
+    .game-card {
+      padding: 16px;
+      border: 1px solid rgba(200, 155, 60, 0.55);
+      border-radius: 8px;
+      background: rgba(10, 50, 60, 0.75);
+    }
+
+    .player-card h3,
+    .match-card h3 {
+      margin: 0 0 8px;
+      color: #f0e6d2;
+    }
+
+    .player-card ul {
+      padding-left: 20px;
+    }
+
+    .match-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .match-card.series-win {
+      border-color: #4b9cd3;
+      background: rgba(22, 70, 105, 0.72);
+    }
+
+    .match-card.series-loss {
+      border-color: #df6666;
+      background: rgba(94, 35, 42, 0.55);
+    }
+
+    .game-card {
+      margin-top: 12px;
+      padding: 12px;
+      background: rgba(9, 20, 40, 0.6);
+    }
+
     #league-error {
+      color: #ff9b9b;
+      text-align: center;
+    }
+
+    #team-error {
       color: #ff9b9b;
       text-align: center;
     }
@@ -226,11 +309,13 @@
         padding: 14px 10px;
       }
 
-      #league-view {
+      #league-view,
+      #team-view {
         padding: 16px;
       }
 
-      #league-name {
+      #league-name,
+      #team-name {
         font-size: 2rem;
       }
     }
@@ -347,6 +432,17 @@
     <main id="league-content" class="league-content" aria-live="polite"></main>
   </div>
 
+  <!-- VUE 3 : STATISTIQUES ET HISTORIQUE DE L'EQUIPE -->
+  <div id="team-view">
+    <div class="top-bar">
+      <button class="back-btn" id="team-back-btn">← Back to league</button>
+    </div>
+    <h1 id="team-name"></h1>
+    <p id="team-subtitle" class="stat-detail"></p>
+    <p id="team-error" role="alert" hidden></p>
+    <main id="team-content" class="team-detail-content" aria-live="polite"></main>
+  </div>
+
   <footer class="site-footer">
     <p>
       Created by <a href="https://github.com/Caron-emse-fr" target="_blank" rel="noopener noreferrer">Caron</a> 
@@ -372,9 +468,17 @@
     const leagueName = document.getElementById('league-name');
     const leagueContent = document.getElementById('league-content');
     const leagueError = document.getElementById('league-error');
+    const teamView = document.getElementById('team-view');
+    const teamName = document.getElementById('team-name');
+    const teamSubtitle = document.getElementById('team-subtitle');
+    const teamContent = document.getElementById('team-content');
+    const teamError = document.getElementById('team-error');
     const backBtn = document.getElementById('back-btn');
+    const teamBackBtn = document.getElementById('team-back-btn');
     const pins = document.querySelectorAll('.map-pin');
     const leagueButtonList = document.getElementById('league-button-list');
+    let selectedLeagueName = '';
+    let selectedCompetitionId = '';
 
     const teamLogoFiles = {
       cloud9: 'cloud9_kia.png',
@@ -472,7 +576,13 @@
       });
 
       addSection('Teams', data.teams || [], team => {
-        const card = createElement('article', 'team-card');
+        const card = createElement('button', 'team-card');
+        card.type = 'button';
+        card.dataset.teamSlug = team.slug;
+        card.setAttribute(
+          'aria-label',
+          `View ${team.team_name || 'team'} statistics and match history`
+        );
         const logoFile = teamLogoFiles[team.slug] || `${team.slug}.png`;
         const logo = createElement('img', 'team-logo');
         logo.setAttribute('src', `assets/team/${logoFile}`);
@@ -498,10 +608,175 @@
       });
     }
 
+    function formatDuration(seconds) {
+      if (!Number.isFinite(seconds)) return 'Not available';
+      const minutes = Math.floor(seconds / 60);
+      const remainingSeconds = String(seconds % 60).padStart(2, '0');
+      return `${minutes}:${remainingSeconds}`;
+    }
+
+    function displayTeam(competition) {
+      const roster = Array.isArray(competition.roster) ? competition.roster : [];
+      const playerSection = createElement('section', 'league-section');
+      playerSection.appendChild(createElement('h2', '', 'Player statistics'));
+      const playerGrid = createElement('div', 'stats-grid');
+
+      roster.forEach(player => {
+        const card = createElement('article', 'player-card');
+        card.appendChild(createElement('h3', '', player.playername || 'Unknown player'));
+
+        if (player.position) {
+          card.appendChild(createElement('p', 'stat-detail', `Position: ${player.position}`));
+        }
+        if (player.games_played !== undefined) {
+          card.appendChild(createElement(
+            'p',
+            'stat-detail',
+            `Games played: ${numberFormat.format(player.games_played)}`
+          ));
+        }
+        if (player.kda_ratio !== undefined) {
+          card.appendChild(createElement(
+            'p',
+            'stat-detail',
+            `KDA ratio: ${numberFormat.format(player.kda_ratio)}`
+          ));
+        }
+        if (player.total_kda) {
+          const { kills, deaths, assists } = player.total_kda;
+          card.appendChild(createElement(
+            'p',
+            'stat-detail',
+            `Total K/D/A: ${numberFormat.format(kills)} / ${numberFormat.format(deaths)} / ${numberFormat.format(assists)}`
+          ));
+        }
+        if (player.avg_kda) {
+          const { kills, deaths, assists } = player.avg_kda;
+          card.appendChild(createElement(
+            'p',
+            'stat-detail',
+            `Average K/D/A: ${numberFormat.format(kills)} / ${numberFormat.format(deaths)} / ${numberFormat.format(assists)}`
+          ));
+        }
+        if (Array.isArray(player.top_picks) && player.top_picks.length) {
+          card.appendChild(createElement('p', 'stat-detail', 'Top champions'));
+          const picksList = createElement('ul', 'stat-detail');
+          player.top_picks.forEach(pick => {
+            const details = [];
+            if (pick.games !== undefined) details.push(`${numberFormat.format(pick.games)} games`);
+            if (pick.winrate !== undefined) details.push(`${numberFormat.format(pick.winrate)}% win rate`);
+            picksList.appendChild(createElement(
+              'li',
+              '',
+              `${pick.champion || 'Unknown champion'}${details.length ? ` (${details.join(', ')})` : ''}`
+            ));
+          });
+          card.appendChild(picksList);
+        }
+        playerGrid.appendChild(card);
+      });
+
+      if (!roster.length) {
+        playerSection.appendChild(createElement('p', 'stat-detail', 'No player statistics available.'));
+      } else {
+        playerSection.appendChild(playerGrid);
+      }
+      teamContent.appendChild(playerSection);
+
+      const historySection = createElement('section', 'league-section');
+      historySection.appendChild(createElement('h2', '', 'Match history'));
+      const splits = Array.isArray(competition.splits) ? competition.splits : [];
+      let seriesCount = 0;
+
+      splits.forEach(split => {
+        const splitSection = createElement('section', 'league-section');
+        splitSection.appendChild(createElement('h3', '', split.split_name || 'Matches'));
+        const matchList = createElement('div', 'match-list');
+
+        (Array.isArray(split.series) ? split.series : []).forEach(series => {
+          seriesCount++;
+          const won = series.win === true;
+          const card = createElement('article', `match-card ${won ? 'series-win' : 'series-loss'}`);
+          const opponent = series.opponent && series.opponent.team_name
+            ? series.opponent.team_name
+            : 'Unknown opponent';
+          card.appendChild(createElement('h3', '', `${opponent} · ${series.score || 'Score unavailable'}`));
+          const result = won ? 'Won' : 'Lost';
+          const date = series.date ? ` · ${series.date}` : '';
+          const playoff = series.is_playoffs ? ' · Playoffs' : '';
+          card.appendChild(createElement('p', 'stat-detail', `${result}${date}${playoff}`));
+
+          (Array.isArray(series.games) ? series.games : []).forEach(game => {
+            const gameCard = createElement('div', 'game-card');
+            const gameNumber = game.game_number === undefined ? '' : `Game ${game.game_number}`;
+            gameCard.appendChild(createElement('strong', '', gameNumber || 'Game'));
+            const gameDetails = [];
+            if (game.duration_sec !== undefined) gameDetails.push(`Duration: ${formatDuration(game.duration_sec)}`);
+            if (game.side) gameDetails.push(`Side: ${game.side}`);
+            if (game.kills) gameDetails.push(`Kills: ${game.kills.team}–${game.kills.opponent}`);
+            if (game.gold_at_15 && game.gold_at_15.diff !== undefined) {
+              gameDetails.push(`Gold diff @ 15 min: ${numberFormat.format(game.gold_at_15.diff)}`);
+            }
+            if (gameDetails.length) {
+              gameCard.appendChild(createElement('p', 'stat-detail', gameDetails.join(' · ')));
+            }
+            card.appendChild(gameCard);
+          });
+          matchList.appendChild(card);
+        });
+
+        if (matchList.childElementCount) splitSection.appendChild(matchList);
+        historySection.appendChild(splitSection);
+      });
+
+      if (!seriesCount) {
+        historySection.appendChild(createElement('p', 'stat-detail', 'No match history available.'));
+      }
+      teamContent.appendChild(historySection);
+    }
+
+    async function openTeam(teamSlug) {
+      teamView.style.display = 'flex';
+      leagueView.style.display = 'none';
+      teamName.textContent = teamSlug;
+      teamSubtitle.textContent = `${selectedLeagueName} · ${selectedCompetitionId}`;
+      teamContent.replaceChildren();
+      teamError.hidden = true;
+      teamError.textContent = '';
+
+      try {
+        const filename = `${teamSlug}.json`;
+        const response = await fetch(`final_data/teams/${encodeURIComponent(filename)}`);
+        if (!response.ok) {
+          throw new Error(`Request failed with status ${response.status}`);
+        }
+
+        const teamData = await response.json();
+        const competition = teamData.competitions && teamData.competitions[selectedCompetitionId];
+        if (!competition) {
+          throw new Error(`No ${selectedCompetitionId} data for ${teamSlug}`);
+        }
+
+        teamName.textContent = teamData.team_name || teamSlug;
+        displayTeam(competition);
+      } catch (error) {
+        console.error(`Unable to load team data for ${teamSlug}.`, error);
+        teamError.textContent = `Unable to load ${teamSlug} data for ${selectedCompetitionId}. Check the team JSON file and try again.`;
+        teamError.hidden = false;
+      }
+    }
+
+    leagueContent.addEventListener('click', event => {
+      const teamButton = event.target.closest('.team-card');
+      if (teamButton) openTeam(teamButton.dataset.teamSlug);
+    });
+
     leagueSelectors.forEach(selector => {
       selector.addEventListener('click', async () => {
         const name = selector.dataset.league;
         const filename = selector.dataset.file;
+        selectedLeagueName = name;
+        selectedCompetitionId = filename.replace(/\.json$/i, '');
         leagueName.textContent = name;
         leagueContent.replaceChildren();
         leagueError.hidden = true;
@@ -527,6 +802,11 @@
     backBtn.addEventListener('click', () => {
       leagueView.style.display = 'none';
       mapView.style.display = 'flex';
+    });
+
+    teamBackBtn.addEventListener('click', () => {
+      teamView.style.display = 'none';
+      leagueView.style.display = 'flex';
     });
   </script>
 

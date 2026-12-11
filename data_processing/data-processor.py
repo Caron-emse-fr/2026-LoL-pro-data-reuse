@@ -1,5 +1,6 @@
 import json
 
+import jsonschema
 import pandas as pd
 from pathlib import Path
 from jsonschema import validate
@@ -121,21 +122,35 @@ def create_team_json():
     df_team = pd.read_csv(dossier / 'data_processing/chaincc-teams-2026-T1.csv')
     df_players = pd.read_csv(dossier / 'data_processing/chaincc-players-2026-T1.csv')
 
+    df_team['dt'] = pd.to_datetime(df_team['date'])
+    df_team['split'] = df_team['split'].fillna('Main')
+    team_game_lookup = df_team.set_index(['game_id', 'team_name']).to_dict(orient='index')
+
+    BAN_COLS = ['ban1', 'ban2', 'ban3', 'ban4', 'ban5']
+    PICK_COLS = ['pick1', 'pick2', 'pick3', 'pick4', 'pick5']
     ROLE_ORDER = {"top": 0, "jng": 1, "mid": 2, "bot": 3, "sup": 4}
 
     with open(dossier / 'schemas/team.schema.json', 'r', encoding='utf-8') as f:
-            schema = json.load(f)
+        schema = json.load(f)
+
+    output_dir = dossier / 'final_data/teams'
+    output_dir.mkdir(parents=True, exist_ok=True)
+
     for team_name, df_team_group in df_team.groupby('team_name'):
-        slug = team_name.replace(" ", "_").replace("-", "_").lower()
+        slug = str(team_name).replace(" ", "_").replace("-", "_").lower()
         logo_url = f"/team/{slug}.png"
-        team_data={
-            "team_name": team_name,
+        team_data = {
+            "team_name": str(team_name),
             "slug": slug,
             "logo_url": logo_url,
             "competitions": {}
         }
+
         for league, df_league in df_team_group.groupby('league'):
-            df_player_league= df_players[(df_players['team_name'] == team_name) & (df_players['league'] == league)]
+            df_player_league = df_players[
+                (df_players['team_name'] == team_name) & (df_players['league'] == league)
+            ]
+
             roster = []
             for playername, df_player in df_player_league.groupby('playername'):
                 position = df_player['position'].iloc[0]
@@ -143,9 +158,14 @@ def create_team_json():
                 kills_sum = int(df_player['kills'].sum())
                 deaths_sum = int(df_player['deaths'].sum())
                 assists_sum = int(df_player['assists'].sum())
-                kda_ratio = round((kills_sum+ assists_sum)/ max(1, deaths_sum), 2)
+                kda_ratio = round((kills_sum + assists_sum) / max(1, deaths_sum), 2)
 
-                top_picks_df= df_player.groupby('champion', as_index=False).agg(games=('champion', 'count'), wins=('result', 'sum')).sort_values(by=['games', 'wins'], ascending=False).head(5)
+                top_picks_df = (
+                    df_player.groupby('champion', as_index=False)
+                    .agg(games=('champion', 'count'), wins=('result', 'sum'))
+                    .sort_values(by=['games', 'wins'], ascending=False)
+                    .head(5)
+                )
                 top_picks = [
                     {
                         "champion": str(row['champion']),
@@ -154,6 +174,7 @@ def create_team_json():
                     }
                     for _, row in top_picks_df.iterrows()
                 ]
+
                 roster.append({
                     "playername": str(playername),
                     "position": str(position),
@@ -171,18 +192,90 @@ def create_team_json():
                     },
                     "top_picks": top_picks
                 })
+
             roster.sort(key=lambda p: (ROLE_ORDER.get(p["position"], 99), -p["games_played"]))
-            if team_name == "Karmine Corp":
-                print(f"Roster for {team_name} in league {league}:")
-                print(roster)
-                print("\n")
-            splits=[]
+
+            splits = []
             for split_name, df_split in df_league.groupby('split'):
+                df_split = df_split.sort_values('dt').copy()
+                new_series = (
+                    (df_split['opponent_team_name'] != df_split['opponent_team_name'].shift(1))
+                    | (df_split['playoffs'] != df_split['playoffs'].shift(1))
+                    | ((df_split['dt'] - df_split['dt'].shift(1)).dt.total_seconds() > 4 * 3600)
+                )
+                df_split['series_idx'] = new_series.cumsum()
+
+                series_list = []
+                for _, df_series in df_split.groupby('series_idx'):
+                    first_row = df_series.iloc[0]
+                    opp_name = str(first_row['opponent_team_name'])
+                    opp_slug = opp_name.replace(" ", "_").replace("-", "_").lower()
+
+                    games_list = []
+                    team_wins = 0
+                    opp_wins = 0
+
+                    for game_idx, (_, g_row) in enumerate(df_series.iterrows(), start=1):
+                        g_win = bool(g_row['result'])
+                        if g_win:
+                            team_wins += 1
+                        else:
+                            opp_wins += 1
+
+                        opp_row = team_game_lookup.get((g_row['game_id'], opp_name), {})
+                        team_gold15 = int(g_row['goldat15'])
+                        diff_gold15 = int(g_row['golddiffat15'])
+                        opp_gold15 = int(opp_row['goldat15']) if 'goldat15' in opp_row else (team_gold15 - diff_gold15)
+
+                        games_list.append({
+                            "game_number": game_idx,
+                            "duration_sec": int(g_row['gamelength']),
+                            "win": g_win,
+                            "side": str(g_row['side']),
+                            "kills": {
+                                "team": int(g_row['teamkills']),
+                                "opponent": int(g_row['teamdeaths'])
+                            },
+                            "gold_at_15": {
+                                "team": team_gold15,
+                                "opponent": opp_gold15,
+                                "diff": diff_gold15
+                            },
+                            "bans": {
+                                "team": [str(g_row[c]) for c in BAN_COLS if pd.notna(g_row[c]) and str(g_row[c]).strip() != ""],
+                                "opponent": [str(opp_row[c]) for c in BAN_COLS if opp_row and pd.notna(opp_row.get(c)) and str(opp_row[c]).strip() != ""]
+                            },
+                            "picks": {
+                                "team": [str(g_row[c]) for c in PICK_COLS if pd.notna(g_row[c]) and str(g_row[c]).strip() != ""],
+                                "opponent": [str(opp_row[c]) for c in PICK_COLS if opp_row and pd.notna(opp_row.get(c)) and str(opp_row[c]).strip() != ""]
+                            }
+                        })
+
+                    series_list.append({
+                        "date": first_row['dt'].strftime('%Y-%m-%d'),
+                        "is_playoffs": bool(first_row['playoffs']),
+                        "opponent": {
+                            "team_name": opp_name,
+                            "slug": opp_slug,
+                            "logo_url": f"/team/{opp_slug}.png"
+                        },
+                        "score": f"{team_wins}-{opp_wins}",
+                        "win": bool(team_wins > opp_wins),
+                        "games": games_list
+                    })
+
                 splits.append({
-                     "split_name": str(split_name),
-                     "series":[]
+                    "split_name": str(split_name),
+                    "series": series_list
                 })
+
             team_data["competitions"][str(league)] = {
                 "roster": roster,
                 "splits": splits
             }
+
+        validate(instance=team_data, schema=schema)
+        with open(output_dir / f"{slug}.json", "w", encoding="utf-8") as out_f:
+            json.dump(team_data, out_f, ensure_ascii=False, indent=2)
+
+create_team_json()

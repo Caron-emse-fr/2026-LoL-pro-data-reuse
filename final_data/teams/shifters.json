@@ -1,0 +1,3243 @@
+{
+  "team_name": "Shifters",
+  "slug": "shifters",
+  "logo_url": "/team/shifters.png",
+  "competitions": {
+    "LEC": {
+      "roster": [
+        {
+          "playername": "Rooster",
+          "position": "top",
+          "games_played": 54,
+          "kda_ratio": 2.48,
+          "total_kda": {
+            "kills": 156,
+            "deaths": 165,
+            "assists": 254
+          },
+          "avg_kda": {
+            "kills": 2.89,
+            "deaths": 3.06,
+            "assists": 4.7
+          },
+          "top_picks": [
+            {
+              "champion": "Gnar",
+              "games": 7,
+              "winrate": 42.86
+            },
+            {
+              "champion": "Jayce",
+              "games": 7,
+              "winrate": 28.57
+            },
+            {
+              "champion": "Rumble",
+              "games": 7,
+              "winrate": 28.57
+            },
+            {
+              "champion": "K'Sante",
+              "games": 7,
+              "winrate": 14.29
+            },
+            {
+              "champion": "Jax",
+              "games": 3,
+              "winrate": 66.67
+            }
+          ]
+        },
+        {
+          "playername": "Boukada",
+          "position": "jng",
+          "games_played": 28,
+          "kda_ratio": 2.46,
+          "total_kda": {
+            "kills": 55,
+            "deaths": 99,
+            "assists": 189
+          },
+          "avg_kda": {
+            "kills": 1.96,
+            "deaths": 3.54,
+            "assists": 6.75
+          },
+          "top_picks": [
+            {
+              "champion": "Vi",
+              "games": 5,
+              "winrate": 20.0
+            },
+            {
+              "champion": "Wukong",
+              "games": 4,
+              "winrate": 50.0
+            },
+            {
+              "champion": "Jarvan IV",
+              "games": 4,
+              "winrate": 25.0
+            },
+            {
+              "champion": "Skarner",
+              "games": 2,
+              "winrate": 100.0
+            },
+            {
+              "champion": "Ambessa",
+              "games": 2,
+              "winrate": 0.0
+            }
+          ]
+        },
+        {
+          "playername": "Sheo",
+          "position": "jng",
+          "games_played": 26,
+          "kda_ratio": 2.5,
+          "total_kda": {
+            "kills": 84,
+            "deaths": 101,
+            "assists": 168
+          },
+          "avg_kda": {
+            "kills": 3.23,
+            "deaths": 3.88,
+            "assists": 6.46
+          },
+          "top_picks": [
+            {
+              "champion": "Pantheon",
+              "games": 3,
+              "winrate": 66.67
+            },
+            {
+              "champion": "Vi",
+              "games": 3,
+              "winrate": 66.67
+            },
+            {
+              "champion": "Wukong",
+              "games": 3,
+              "winrate": 33.33
+            },
+            {
+              "champion": "Lee Sin",
+              "games": 3,
+              "winrate": 0.0
+            },
+            {
+              "champion": "Naafiri",
+              "games": 3,
+              "winrate": 0.0
+            }
+          ]
+        },
+        {
+          "playername": "nuc",
+          "position": "mid",
+          "games_played": 54,
+          "kda_ratio": 2.55,
+          "total_kda": {
+            "kills": 196,
+            "deaths": 185,
+            "assists": 276
+          },
+          "avg_kda": {
+            "kills": 3.63,
+            "deaths": 3.43,
+            "assists": 5.11
+          },
+          "top_picks": [
+            {
+              "champion": "Viktor",
+              "games": 10,
+              "winrate": 20.0
+            },
+            {
+              "champion": "Anivia",
+              "games": 8,
+              "winrate": 50.0
+            },
+            {
+              "champion": "Taliyah",
+              "games": 7,
+              "winrate": 42.86
+            },
+            {
+              "champion": "Azir",
+              "games": 6,
+              "winrate": 33.33
+            },
+            {
+              "champion": "Ryze",
+              "games": 6,
+              "winrate": 16.67
+            }
+          ]
+        },
+        {
+          "playername": "Paduck",
+          "position": "bot",
+          "games_played": 54,
+          "kda_ratio": 2.28,
+          "total_kda": {
+            "kills": 195,
+            "deaths": 186,
+            "assists": 229
+          },
+          "avg_kda": {
+            "kills": 3.61,
+            "deaths": 3.44,
+            "assists": 4.24
+          },
+          "top_picks": [
+            {
+              "champion": "Ezreal",
+              "games": 11,
+              "winrate": 18.18
+            },
+            {
+              "champion": "Lucian",
+              "games": 6,
+              "winrate": 50.0
+            },
+            {
+              "champion": "Varus",
+              "games": 5,
+              "winrate": 60.0
+            },
+            {
+              "champion": "Yunara",
+              "games": 5,
+              "winrate": 40.0
+            },
+            {
+              "champion": "Corki",
+              "games": 4,
+              "winrate": 25.0
+            }
+          ]
+        },
+        {
+          "playername": "Trymbi",
+          "position": "sup",
+          "games_played": 33,
+          "kda_ratio": 2.67,
+          "total_kda": {
+            "kills": 18,
+            "deaths": 129,
+            "assists": 327
+          },
+          "avg_kda": {
+            "kills": 0.55,
+            "deaths": 3.91,
+            "assists": 9.91
+          },
+          "top_picks": [
+            {
+              "champion": "Karma",
+              "games": 7,
+              "winrate": 14.29
+            },
+            {
+              "champion": "Bard",
+              "games": 5,
+              "winrate": 20.0
+            },
+            {
+              "champion": "Neeko",
+              "games": 5,
+              "winrate": 20.0
+            },
+            {
+              "champion": "Milio",
+              "games": 3,
+              "winrate": 100.0
+            },
+            {
+              "champion": "Alistar",
+              "games": 2,
+              "winrate": 100.0
+            }
+          ]
+        },
+        {
+          "playername": "Stend",
+          "position": "sup",
+          "games_played": 21,
+          "kda_ratio": 2.38,
+          "total_kda": {
+            "kills": 18,
+            "deaths": 91,
+            "assists": 199
+          },
+          "avg_kda": {
+            "kills": 0.86,
+            "deaths": 4.33,
+            "assists": 9.48
+          },
+          "top_picks": [
+            {
+              "champion": "Rell",
+              "games": 5,
+              "winrate": 20.0
+            },
+            {
+              "champion": "Leona",
+              "games": 3,
+              "winrate": 33.33
+            },
+            {
+              "champion": "Milio",
+              "games": 3,
+              "winrate": 0.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "winrate": 100.0
+            },
+            {
+              "champion": "Shen",
+              "games": 2,
+              "winrate": 50.0
+            }
+          ]
+        }
+      ],
+      "splits": [
+        {
+          "split_name": "Spring",
+          "series": [
+            {
+              "date": "2026-04-04",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "SK Gaming",
+                "slug": "sk_gaming",
+                "logo_url": "/team/sk_gaming.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1504,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 5,
+                    "opponent": 15
+                  },
+                  "gold_at_15": {
+                    "team": 25256,
+                    "opponent": 26285,
+                    "diff": -1029
+                  },
+                  "bans": {
+                    "team": [
+                      "Rumble",
+                      "Ashe",
+                      "Karma",
+                      "Nautilus",
+                      "Bard"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Azir",
+                      "Jarvan IV",
+                      "Gwen",
+                      "Ambessa"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ryze",
+                      "Pantheon",
+                      "Yunara",
+                      "Lulu",
+                      "Gnar"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Xin Zhao",
+                      "Ezreal",
+                      "Sion",
+                      "Nami"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2592,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 21,
+                    "opponent": 27
+                  },
+                  "gold_at_15": {
+                    "team": 24711,
+                    "opponent": 25735,
+                    "diff": -1024
+                  },
+                  "bans": {
+                    "team": [
+                      "Rumble",
+                      "Ashe",
+                      "Varus",
+                      "Anivia",
+                      "Kennen"
+                    ],
+                    "opponent": [
+                      "Jarvan IV",
+                      "Azir",
+                      "Vi",
+                      "Aurora",
+                      "Renekton"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Wukong",
+                      "Corki",
+                      "Nautilus",
+                      "Viktor",
+                      "Zaahen"
+                    ],
+                    "opponent": [
+                      "Ambessa",
+                      "Xayah",
+                      "Rakan",
+                      "Dr. Mundo",
+                      "Akali"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-04-12",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Team Vitality",
+                "slug": "team_vitality",
+                "logo_url": "/team/team_vitality.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2004,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 19,
+                    "opponent": 7
+                  },
+                  "gold_at_15": {
+                    "team": 28886,
+                    "opponent": 25532,
+                    "diff": 3354
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Pantheon",
+                      "Caitlyn",
+                      "Renekton",
+                      "Dr. Mundo"
+                    ],
+                    "opponent": [
+                      "Vi",
+                      "Cassiopeia",
+                      "LeBlanc",
+                      "Ryze",
+                      "Aurora"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ezreal",
+                      "Jarvan IV",
+                      "Karma",
+                      "Taliyah",
+                      "Jayce"
+                    ],
+                    "opponent": [
+                      "Azir",
+                      "Corki",
+                      "Nami",
+                      "Xin Zhao",
+                      "Rumble"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1741,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 9,
+                    "opponent": 19
+                  },
+                  "gold_at_15": {
+                    "team": 26110,
+                    "opponent": 26447,
+                    "diff": -337
+                  },
+                  "bans": {
+                    "team": [
+                      "Caitlyn",
+                      "Pantheon",
+                      "Nautilus",
+                      "Syndra"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Ryze",
+                      "Mel",
+                      "Varus",
+                      "Galio"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Bard",
+                      "Vi",
+                      "Aurora",
+                      "Renekton",
+                      "Kai'Sa"
+                    ],
+                    "opponent": [
+                      "Yunara",
+                      "Wukong",
+                      "Lulu",
+                      "Akali",
+                      "Gnar"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 1830,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 6,
+                    "opponent": 22
+                  },
+                  "gold_at_15": {
+                    "team": 24693,
+                    "opponent": 26750,
+                    "diff": -2057
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Pantheon",
+                      "Caitlyn",
+                      "Syndra",
+                      "Aurelion Sol"
+                    ],
+                    "opponent": [
+                      "Seraphine",
+                      "Ryze",
+                      "Sivir",
+                      "Nocturne",
+                      "Jhin"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ambessa",
+                      "Neeko",
+                      "Mel",
+                      "Viktor",
+                      "Zaahen"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Nautilus",
+                      "Aatrox",
+                      "Galio",
+                      "Camille"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-04-13",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "GiantX",
+                "slug": "giantx",
+                "logo_url": "/team/giantx.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2013,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 8,
+                    "opponent": 13
+                  },
+                  "gold_at_15": {
+                    "team": 26704,
+                    "opponent": 26072,
+                    "diff": 632
+                  },
+                  "bans": {
+                    "team": [
+                      "Nautilus",
+                      "Xin Zhao",
+                      "Vi",
+                      "LeBlanc",
+                      "Sion"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Ryze",
+                      "Karma",
+                      "Annie",
+                      "Rumble"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Jarvan IV",
+                      "Yunara",
+                      "Lulu",
+                      "Jayce",
+                      "Ahri"
+                    ],
+                    "opponent": [
+                      "Ezreal",
+                      "Bard",
+                      "Wukong",
+                      "Aurora",
+                      "K'Sante"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1881,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 5,
+                    "opponent": 20
+                  },
+                  "gold_at_15": {
+                    "team": 25707,
+                    "opponent": 26627,
+                    "diff": -920
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Xin Zhao",
+                      "Vi",
+                      "Neeko",
+                      "Rumble"
+                    ],
+                    "opponent": [
+                      "Anivia",
+                      "Nautilus",
+                      "Cassiopeia",
+                      "Skarner",
+                      "Gnar"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Varus",
+                      "Azir",
+                      "Karma",
+                      "Dr. Mundo",
+                      "Vayne"
+                    ],
+                    "opponent": [
+                      "Ryze",
+                      "Jhin",
+                      "Nocturne",
+                      "Renekton",
+                      "Rakan"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-04-20",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "G2 Esports",
+                "slug": "g2_esports",
+                "logo_url": "/team/g2_esports.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2308,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 13,
+                    "opponent": 13
+                  },
+                  "gold_at_15": {
+                    "team": 26341,
+                    "opponent": 26601,
+                    "diff": -260
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Ashe",
+                      "Rumble",
+                      "Sion",
+                      "Pantheon"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Varus",
+                      "Jarvan IV",
+                      "Jayce",
+                      "Vayne"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ezreal",
+                      "Karma",
+                      "Anivia",
+                      "Vi",
+                      "Akali"
+                    ],
+                    "opponent": [
+                      "Ryze",
+                      "Corki",
+                      "Nami",
+                      "Gnar",
+                      "Nocturne"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2334,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 19
+                  },
+                  "gold_at_15": {
+                    "team": 24609,
+                    "opponent": 28090,
+                    "diff": -3481
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Ashe",
+                      "Xin Zhao",
+                      "Sion",
+                      "LeBlanc"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Varus",
+                      "Jarvan IV",
+                      "Caitlyn",
+                      "Annie"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Pantheon",
+                      "Neeko",
+                      "Jayce",
+                      "Kai'Sa",
+                      "Taliyah"
+                    ],
+                    "opponent": [
+                      "Lulu",
+                      "Wukong",
+                      "Yunara",
+                      "Aurora",
+                      "K'Sante"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-04-24",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Fnatic",
+                "slug": "fnatic",
+                "logo_url": "/team/fnatic.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2238,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 6,
+                    "opponent": 16
+                  },
+                  "gold_at_15": {
+                    "team": 28283,
+                    "opponent": 25739,
+                    "diff": 2544
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Ashe",
+                      "Vi",
+                      "Sion",
+                      "Rumble"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Varus",
+                      "Ryze",
+                      "Bard",
+                      "Azir"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ezreal",
+                      "Jarvan IV",
+                      "Jayce",
+                      "Nami",
+                      "LeBlanc"
+                    ],
+                    "opponent": [
+                      "Karma",
+                      "Skarner",
+                      "Caitlyn",
+                      "Aurora",
+                      "K'Sante"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2062,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 10,
+                    "opponent": 24
+                  },
+                  "gold_at_15": {
+                    "team": 26427,
+                    "opponent": 24648,
+                    "diff": 1779
+                  },
+                  "bans": {
+                    "team": [
+                      "Ashe",
+                      "Vi",
+                      "Sion",
+                      "Lulu",
+                      "Xayah"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Varus",
+                      "Azir",
+                      "Nautilus",
+                      "Bard"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Rumble",
+                      "Ryze",
+                      "Nocturne",
+                      "Kalista",
+                      "Renata Glasc"
+                    ],
+                    "opponent": [
+                      "Pantheon",
+                      "Ornn",
+                      "Anivia",
+                      "Neeko",
+                      "Yunara"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-04-25",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Karmine Corp",
+                "slug": "karmine_corp",
+                "logo_url": "/team/karmine_corp.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1749,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 5,
+                    "opponent": 20
+                  },
+                  "gold_at_15": {
+                    "team": 24371,
+                    "opponent": 27909,
+                    "diff": -3538
+                  },
+                  "bans": {
+                    "team": [
+                      "Ashe",
+                      "Pantheon",
+                      "Rumble",
+                      "Nocturne",
+                      "Sion"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Jarvan IV",
+                      "Varus",
+                      "Gwen",
+                      "Jayce"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Karma",
+                      "Ezreal",
+                      "Azir",
+                      "Ambessa",
+                      "Akali"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Caitlyn",
+                      "Bard",
+                      "Vi",
+                      "Gnar"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2432,
+                  "win": true,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 18,
+                    "opponent": 20
+                  },
+                  "gold_at_15": {
+                    "team": 26171,
+                    "opponent": 25045,
+                    "diff": 1126
+                  },
+                  "bans": {
+                    "team": [
+                      "Ashe",
+                      "Pantheon",
+                      "Rumble",
+                      "Jayce",
+                      "Nocturne"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Jarvan IV",
+                      "Varus",
+                      "Skarner",
+                      "Yorick"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Lucian",
+                      "Milio",
+                      "Anivia",
+                      "Viego",
+                      "Irelia"
+                    ],
+                    "opponent": [
+                      "Nami",
+                      "Corki",
+                      "Ryze",
+                      "Wukong",
+                      "Aurora"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 2194,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 17,
+                    "opponent": 27
+                  },
+                  "gold_at_15": {
+                    "team": 26533,
+                    "opponent": 26283,
+                    "diff": 250
+                  },
+                  "bans": {
+                    "team": [
+                      "Ashe",
+                      "Pantheon",
+                      "Rumble",
+                      "Yunara",
+                      "Aphelios"
+                    ],
+                    "opponent": [
+                      "Jarvan IV",
+                      "Jayce",
+                      "Nautilus",
+                      "Xin Zhao",
+                      "Gwen"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Varus",
+                      "Neeko",
+                      "Cassiopeia",
+                      "Sejuani",
+                      "Olaf"
+                    ],
+                    "opponent": [
+                      "Lulu",
+                      "Nocturne",
+                      "Annie",
+                      "Sion",
+                      "Sivir"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-04-26",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Natus Vincere",
+                "slug": "natus_vincere",
+                "logo_url": "/team/natus_vincere.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2666,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 16,
+                    "opponent": 22
+                  },
+                  "gold_at_15": {
+                    "team": 25944,
+                    "opponent": 27800,
+                    "diff": -1856
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Sion",
+                      "Pantheon",
+                      "Anivia",
+                      "Azir"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Jarvan IV",
+                      "Varus",
+                      "Vayne",
+                      "Jayce"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ezreal",
+                      "Karma",
+                      "Ryze",
+                      "Darius",
+                      "Aurora"
+                    ],
+                    "opponent": [
+                      "Ashe",
+                      "Seraphine",
+                      "Xin Zhao",
+                      "Rumble",
+                      "Viktor"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1877,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 21,
+                    "opponent": 5
+                  },
+                  "gold_at_15": {
+                    "team": 27061,
+                    "opponent": 25003,
+                    "diff": 2058
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Sion",
+                      "Caitlyn",
+                      "Yorick",
+                      "Ornn"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Jarvan IV",
+                      "Varus",
+                      "Azir",
+                      "Lissandra"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Lucian",
+                      "Milio",
+                      "Jayce",
+                      "Shen",
+                      "Anivia"
+                    ],
+                    "opponent": [
+                      "Nami",
+                      "Vi",
+                      "Corki",
+                      "K'Sante",
+                      "Ahri"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 2202,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 12,
+                    "opponent": 21
+                  },
+                  "gold_at_15": {
+                    "team": 26826,
+                    "opponent": 30142,
+                    "diff": -3316
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Lulu",
+                      "Sion",
+                      "Nocturne",
+                      "Pantheon"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "LeBlanc",
+                      "Nautilus",
+                      "Vayne",
+                      "Gnar"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Caitlyn",
+                      "Bard",
+                      "Taliyah",
+                      "Jarvan IV",
+                      "Kennen"
+                    ],
+                    "opponent": [
+                      "Azir",
+                      "Jhin",
+                      "Neeko",
+                      "Renekton",
+                      "Qiyana"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-05-03",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Team Heretics",
+                "slug": "team_heretics",
+                "logo_url": "/team/team_heretics.png"
+              },
+              "score": "2-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2608,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 25,
+                    "opponent": 14
+                  },
+                  "gold_at_15": {
+                    "team": 26572,
+                    "opponent": 26756,
+                    "diff": -184
+                  },
+                  "bans": {
+                    "team": [
+                      "Nautilus",
+                      "Jarvan IV",
+                      "Varus",
+                      "Ziggs",
+                      "Bard"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Karma",
+                      "Ryze",
+                      "Xin Zhao",
+                      "Wukong"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Seraphine",
+                      "Ashe",
+                      "Rumble",
+                      "Pantheon",
+                      "Anivia"
+                    ],
+                    "opponent": [
+                      "Aurora",
+                      "Nocturne",
+                      "Jayce",
+                      "Zeri",
+                      "Yuumi"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1799,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 21,
+                    "opponent": 7
+                  },
+                  "gold_at_15": {
+                    "team": 26650,
+                    "opponent": 26760,
+                    "diff": -110
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Ryze",
+                      "Jarvan IV",
+                      "LeBlanc",
+                      "Vi"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Milio",
+                      "Karma",
+                      "Vayne",
+                      "Renekton"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ezreal",
+                      "Bard",
+                      "Wukong",
+                      "Ahri",
+                      "Gnar"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Neeko",
+                      "Ambessa",
+                      "Skarner",
+                      "Annie"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-05-04",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Movistar KOI",
+                "slug": "movistar_koi",
+                "logo_url": "/team/movistar_koi.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2187,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 13,
+                    "opponent": 14
+                  },
+                  "gold_at_15": {
+                    "team": 25481,
+                    "opponent": 24482,
+                    "diff": 999
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Rumble",
+                      "Karma",
+                      "Caitlyn",
+                      "Nautilus"
+                    ],
+                    "opponent": [
+                      "Ashe",
+                      "Xin Zhao",
+                      "Varus",
+                      "Yorick",
+                      "Vayne"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Lucian",
+                      "Pantheon",
+                      "Milio",
+                      "Taliyah",
+                      "Irelia"
+                    ],
+                    "opponent": [
+                      "Jarvan IV",
+                      "Azir",
+                      "Jayce",
+                      "Kalista",
+                      "Renata Glasc"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2018,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 10,
+                    "opponent": 17
+                  },
+                  "gold_at_15": {
+                    "team": 28040,
+                    "opponent": 25259,
+                    "diff": 2781
+                  },
+                  "bans": {
+                    "team": [
+                      "Nautilus",
+                      "Rumble",
+                      "Caitlyn",
+                      "Akali",
+                      "Ryze"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Varus",
+                      "Nocturne",
+                      "Anivia",
+                      "Olaf"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Karma",
+                      "Ezreal",
+                      "Gnar",
+                      "Dr. Mundo",
+                      "Viktor"
+                    ],
+                    "opponent": [
+                      "Ashe",
+                      "Xin Zhao",
+                      "Seraphine",
+                      "Shyvana",
+                      "Sylas"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 1909,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 20,
+                    "opponent": 28
+                  },
+                  "gold_at_15": {
+                    "team": 27412,
+                    "opponent": 24971,
+                    "diff": 2441
+                  },
+                  "bans": {
+                    "team": [
+                      "Orianna",
+                      "Sion",
+                      "Caitlyn",
+                      "Ryze",
+                      "Nautilus"
+                    ],
+                    "opponent": [
+                      "Lulu",
+                      "Rumble",
+                      "Nami",
+                      "Aurora",
+                      "Olaf"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Nocturne",
+                      "Zeri",
+                      "Bard",
+                      "Ahri",
+                      "Naafiri"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Vi",
+                      "Anivia",
+                      "Kai'Sa",
+                      "Rakan"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "split_name": "Summer",
+          "series": [
+            {
+              "date": "2026-07-31",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Movistar KOI",
+                "slug": "movistar_koi",
+                "logo_url": "/team/movistar_koi.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2542,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 24,
+                    "opponent": 13
+                  },
+                  "gold_at_15": {
+                    "team": 26127,
+                    "opponent": 25963,
+                    "diff": 164
+                  },
+                  "bans": {
+                    "team": [
+                      "Poppy",
+                      "Akali",
+                      "Camille",
+                      "Anivia",
+                      "Vayne"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Jayce",
+                      "Locke",
+                      "Lucian",
+                      "Ezreal"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Cassiopeia",
+                      "Rell",
+                      "Olaf",
+                      "Vladimir",
+                      "Gnar"
+                    ],
+                    "opponent": [
+                      "Vi",
+                      "Shen",
+                      "Viktor",
+                      "Ziggs",
+                      "Ambessa"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1706,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 4,
+                    "opponent": 18
+                  },
+                  "gold_at_15": {
+                    "team": 26075,
+                    "opponent": 27748,
+                    "diff": -1673
+                  },
+                  "bans": {
+                    "team": [
+                      "Akali",
+                      "Camille",
+                      "Nocturne",
+                      "Sylas",
+                      "Kai'Sa"
+                    ],
+                    "opponent": [
+                      "Poppy",
+                      "Locke",
+                      "Syndra",
+                      "Yorick",
+                      "Irelia"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ezreal",
+                      "Orianna",
+                      "Alistar",
+                      "Naafiri",
+                      "K'Sante"
+                    ],
+                    "opponent": [
+                      "Jayce",
+                      "Lee Sin",
+                      "Leona",
+                      "Lucian",
+                      "Galio"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 1738,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 8,
+                    "opponent": 28
+                  },
+                  "gold_at_15": {
+                    "team": 23942,
+                    "opponent": 28939,
+                    "diff": -4997
+                  },
+                  "bans": {
+                    "team": [
+                      "Camille",
+                      "Nocturne",
+                      "Caitlyn",
+                      "Anivia",
+                      "Yone"
+                    ],
+                    "opponent": [
+                      "Poppy",
+                      "Locke",
+                      "Syndra",
+                      "Aurora",
+                      "Akali"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Wukong",
+                      "Varus",
+                      "Ryze",
+                      "Thresh",
+                      "Kalista"
+                    ],
+                    "opponent": [
+                      "Rumble",
+                      "Trundle",
+                      "Sivir",
+                      "Nautilus",
+                      "Taliyah"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-03",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Natus Vincere",
+                "slug": "natus_vincere",
+                "logo_url": "/team/natus_vincere.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2382,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 16,
+                    "opponent": 20
+                  },
+                  "gold_at_15": {
+                    "team": 26442,
+                    "opponent": 25253,
+                    "diff": 1189
+                  },
+                  "bans": {
+                    "team": [
+                      "Jarvan IV",
+                      "Camille",
+                      "Bard",
+                      "Ezreal",
+                      "Vayne"
+                    ],
+                    "opponent": [
+                      "Jayce",
+                      "Cassiopeia",
+                      "Orianna",
+                      "Locke",
+                      "Akali"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Viktor",
+                      "Nocturne",
+                      "Shen",
+                      "Ziggs",
+                      "Olaf"
+                    ],
+                    "opponent": [
+                      "Syndra",
+                      "Leona",
+                      "Zaahen",
+                      "Corki",
+                      "Jax"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2073,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 10,
+                    "opponent": 22
+                  },
+                  "gold_at_15": {
+                    "team": 26087,
+                    "opponent": 28116,
+                    "diff": -2029
+                  },
+                  "bans": {
+                    "team": [
+                      "Jarvan IV",
+                      "Cassiopeia",
+                      "Orianna",
+                      "Kai'Sa",
+                      "Taliyah"
+                    ],
+                    "opponent": [
+                      "Jayce",
+                      "Poppy",
+                      "Locke",
+                      "Xin Zhao",
+                      "Skarner"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Rell",
+                      "Anivia",
+                      "Ezreal",
+                      "Naafiri",
+                      "K'Sante"
+                    ],
+                    "opponent": [
+                      "Camille",
+                      "Rumble",
+                      "Vi",
+                      "Varus",
+                      "Annie"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-07",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "GiantX",
+                "slug": "giantx",
+                "logo_url": "/team/giantx.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2179,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 10,
+                    "opponent": 16
+                  },
+                  "gold_at_15": {
+                    "team": 26382,
+                    "opponent": 26046,
+                    "diff": 336
+                  },
+                  "bans": {
+                    "team": [
+                      "Vi",
+                      "Syndra",
+                      "Jayce",
+                      "Akali",
+                      "Gnar"
+                    ],
+                    "opponent": [
+                      "Poppy",
+                      "Nocturne",
+                      "Cassiopeia",
+                      "Rell",
+                      "Lucian"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Rumble",
+                      "Wukong",
+                      "Viktor",
+                      "Rakan",
+                      "Corki"
+                    ],
+                    "opponent": [
+                      "Jarvan IV",
+                      "Ezreal",
+                      "Shen",
+                      "Ornn",
+                      "Orianna"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2130,
+                  "win": true,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 17,
+                    "opponent": 11
+                  },
+                  "gold_at_15": {
+                    "team": 23010,
+                    "opponent": 28290,
+                    "diff": -5280
+                  },
+                  "bans": {
+                    "team": [
+                      "Vi",
+                      "Jayce",
+                      "Cassiopeia",
+                      "Ziggs",
+                      "Varus"
+                    ],
+                    "opponent": [
+                      "Poppy",
+                      "Nocturne",
+                      "Syndra",
+                      "Vayne",
+                      "Olaf"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Leona",
+                      "Trundle",
+                      "Anivia",
+                      "Gnar",
+                      "Taliyah"
+                    ],
+                    "opponent": [
+                      "Camille",
+                      "Ryze",
+                      "Lee Sin",
+                      "Twisted Fate",
+                      "Lucian"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 1587,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 5,
+                    "opponent": 22
+                  },
+                  "gold_at_15": {
+                    "team": 25366,
+                    "opponent": 28977,
+                    "diff": -3611
+                  },
+                  "bans": {
+                    "team": [
+                      "Poppy",
+                      "Skarner",
+                      "Xin Zhao",
+                      "Caitlyn",
+                      "Renekton"
+                    ],
+                    "opponent": [
+                      "Jayce",
+                      "Vi",
+                      "Cassiopeia",
+                      "Tristana",
+                      "Varus"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Rell",
+                      "Naafiri",
+                      "Akali",
+                      "Ambessa",
+                      "Zeri"
+                    ],
+                    "opponent": [
+                      "Bard",
+                      "Nocturne",
+                      "Galio",
+                      "Jhin",
+                      "Warwick"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-14",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "SK Gaming",
+                "slug": "sk_gaming",
+                "logo_url": "/team/sk_gaming.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1600,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 7,
+                    "opponent": 19
+                  },
+                  "gold_at_15": {
+                    "team": 25368,
+                    "opponent": 25789,
+                    "diff": -421
+                  },
+                  "bans": {
+                    "team": [
+                      "Poppy",
+                      "Varus",
+                      "Lee Sin",
+                      "Xayah",
+                      "Yunara"
+                    ],
+                    "opponent": [
+                      "Cassiopeia",
+                      "Jayce",
+                      "Nocturne",
+                      "Vayne",
+                      "Locke"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Vi",
+                      "Lucian",
+                      "Milio",
+                      "Ambessa",
+                      "Sylas"
+                    ],
+                    "opponent": [
+                      "Syndra",
+                      "Jarvan IV",
+                      "Gnar",
+                      "Nautilus",
+                      "Corki"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2474,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 24,
+                    "opponent": 28
+                  },
+                  "gold_at_15": {
+                    "team": 27343,
+                    "opponent": 27191,
+                    "diff": 152
+                  },
+                  "bans": {
+                    "team": [
+                      "Varus",
+                      "Lee Sin",
+                      "Nocturne",
+                      "Leona",
+                      "K'Sante"
+                    ],
+                    "opponent": [
+                      "Cassiopeia",
+                      "Jayce",
+                      "Olaf",
+                      "Tristana",
+                      "Caitlyn"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Viktor",
+                      "Rumble",
+                      "Bard",
+                      "Poppy",
+                      "Jhin"
+                    ],
+                    "opponent": [
+                      "Pantheon",
+                      "Xerath",
+                      "Akali",
+                      "Camille",
+                      "Rell"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-15",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "G2 Esports",
+                "slug": "g2_esports",
+                "logo_url": "/team/g2_esports.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2922,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 19,
+                    "opponent": 16
+                  },
+                  "gold_at_15": {
+                    "team": 26178,
+                    "opponent": 25012,
+                    "diff": 1166
+                  },
+                  "bans": {
+                    "team": [
+                      "Lucian",
+                      "Jarvan IV",
+                      "Akali",
+                      "Nocturne",
+                      "Bard"
+                    ],
+                    "opponent": [
+                      "Cassiopeia",
+                      "Vi",
+                      "Locke",
+                      "Ezreal",
+                      "Trundle"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Viktor",
+                      "Jayce",
+                      "Leona",
+                      "Jhin",
+                      "Lee Sin"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Varus",
+                      "Olaf",
+                      "Rell",
+                      "Skarner"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2185,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 7,
+                    "opponent": 16
+                  },
+                  "gold_at_15": {
+                    "team": 25885,
+                    "opponent": 25516,
+                    "diff": 369
+                  },
+                  "bans": {
+                    "team": [
+                      "Cassiopeia",
+                      "Jarvan IV",
+                      "Caitlyn",
+                      "Syndra",
+                      "Taliyah"
+                    ],
+                    "opponent": [
+                      "Nocturne",
+                      "Poppy",
+                      "Nautilus",
+                      "Vayne",
+                      "Twisted Fate"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Lucian",
+                      "Milio",
+                      "Xin Zhao",
+                      "Anivia",
+                      "Gnar"
+                    ],
+                    "opponent": [
+                      "Vi",
+                      "Yunara",
+                      "Lulu",
+                      "Ahri",
+                      "K'Sante"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-22",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Fnatic",
+                "slug": "fnatic",
+                "logo_url": "/team/fnatic.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2051,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 2,
+                    "opponent": 10
+                  },
+                  "gold_at_15": {
+                    "team": 24149,
+                    "opponent": 25177,
+                    "diff": -1028
+                  },
+                  "bans": {
+                    "team": [
+                      "Ezreal",
+                      "Vi",
+                      "Cassiopeia",
+                      "Ryze",
+                      "Akali"
+                    ],
+                    "opponent": [
+                      "Nautilus",
+                      "Orianna",
+                      "Jayce",
+                      "Poppy",
+                      "K'Sante"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Milio",
+                      "Yunara",
+                      "Viktor",
+                      "Lee Sin",
+                      "Galio"
+                    ],
+                    "opponent": [
+                      "Lucian",
+                      "Nami",
+                      "Jarvan IV",
+                      "Rumble",
+                      "Yone"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1977,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 24
+                  },
+                  "gold_at_15": {
+                    "team": 27503,
+                    "opponent": 26718,
+                    "diff": 785
+                  },
+                  "bans": {
+                    "team": [
+                      "Ezreal",
+                      "Vi",
+                      "Cassiopeia",
+                      "Alistar",
+                      "Bard"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Jayce",
+                      "Anivia",
+                      "Vayne",
+                      "Renekton"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Taliyah",
+                      "Pantheon",
+                      "Leona",
+                      "Tristana",
+                      "Jax"
+                    ],
+                    "opponent": [
+                      "Ryze",
+                      "Nocturne",
+                      "Jhin",
+                      "Rell",
+                      "Ambessa"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-23",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Karmine Corp",
+                "slug": "karmine_corp",
+                "logo_url": "/team/karmine_corp.png"
+              },
+              "score": "1-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2235,
+                  "win": true,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 20,
+                    "opponent": 19
+                  },
+                  "gold_at_15": {
+                    "team": 24397,
+                    "opponent": 28308,
+                    "diff": -3911
+                  },
+                  "bans": {
+                    "team": [
+                      "Jarvan IV",
+                      "Syndra",
+                      "Rumble",
+                      "Olaf",
+                      "Skarner"
+                    ],
+                    "opponent": [
+                      "Poppy",
+                      "Nocturne",
+                      "Jayce",
+                      "Jhin",
+                      "Vayne"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Vi",
+                      "Viktor",
+                      "Nautilus",
+                      "Varus",
+                      "Jax"
+                    ],
+                    "opponent": [
+                      "Cassiopeia",
+                      "Caitlyn",
+                      "Bard",
+                      "Ambessa",
+                      "Xin Zhao"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 2108,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 24
+                  },
+                  "gold_at_15": {
+                    "team": 27200,
+                    "opponent": 26570,
+                    "diff": 630
+                  },
+                  "bans": {
+                    "team": [
+                      "Poppy",
+                      "Orianna",
+                      "Jarvan IV",
+                      "Olaf",
+                      "Vayne"
+                    ],
+                    "opponent": [
+                      "Nocturne",
+                      "Jayce",
+                      "Rumble",
+                      "Anivia",
+                      "Syndra"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Lee Sin",
+                      "Rell",
+                      "Miss Fortune",
+                      "Gnar",
+                      "Taliyah"
+                    ],
+                    "opponent": [
+                      "Ezreal",
+                      "Naafiri",
+                      "Ryze",
+                      "Leona",
+                      "Twisted Fate"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 3,
+                  "duration_sec": 1977,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 8,
+                    "opponent": 17
+                  },
+                  "gold_at_15": {
+                    "team": 26057,
+                    "opponent": 26865,
+                    "diff": -808
+                  },
+                  "bans": {
+                    "team": [
+                      "Syndra",
+                      "Orianna",
+                      "Jarvan IV",
+                      "K'Sante",
+                      "Qiyana"
+                    ],
+                    "opponent": [
+                      "Nocturne",
+                      "Jayce",
+                      "Anivia",
+                      "Skarner",
+                      "Poppy"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Rumble",
+                      "Kalista",
+                      "Thresh",
+                      "Tristana",
+                      "Maokai"
+                    ],
+                    "opponent": [
+                      "Lucian",
+                      "Milio",
+                      "Akali",
+                      "Wukong",
+                      "Sylas"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-28",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Team Heretics",
+                "slug": "team_heretics",
+                "logo_url": "/team/team_heretics.png"
+              },
+              "score": "2-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1703,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 12,
+                    "opponent": 6
+                  },
+                  "gold_at_15": {
+                    "team": 26919,
+                    "opponent": 25348,
+                    "diff": 1571
+                  },
+                  "bans": {
+                    "team": [
+                      "Jarvan IV",
+                      "Akali",
+                      "Nocturne",
+                      "Ezreal",
+                      "Lucian"
+                    ],
+                    "opponent": [
+                      "Cassiopeia",
+                      "Jayce",
+                      "Vi",
+                      "Rell",
+                      "Rakan"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Viktor",
+                      "Trundle",
+                      "Rumble",
+                      "Nautilus",
+                      "Varus"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Wukong",
+                      "K'Sante",
+                      "Seraphine",
+                      "Ashe"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1563,
+                  "win": true,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 13,
+                    "opponent": 7
+                  },
+                  "gold_at_15": {
+                    "team": 27094,
+                    "opponent": 25051,
+                    "diff": 2043
+                  },
+                  "bans": {
+                    "team": [
+                      "Cassiopeia",
+                      "Jayce",
+                      "Bard",
+                      "Xayah",
+                      "Lulu"
+                    ],
+                    "opponent": [
+                      "Anivia",
+                      "Lee Sin",
+                      "Syndra",
+                      "Ezreal",
+                      "Lucian"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Taliyah",
+                      "Vi",
+                      "Jax",
+                      "Shen",
+                      "Tristana"
+                    ],
+                    "opponent": [
+                      "Ryze",
+                      "Olaf",
+                      "Nocturne",
+                      "Jhin",
+                      "Alistar"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-08-30",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Team Vitality",
+                "slug": "team_vitality",
+                "logo_url": "/team/team_vitality.png"
+              },
+              "score": "0-2",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1936,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 32
+                  },
+                  "gold_at_15": {
+                    "team": 27696,
+                    "opponent": 28740,
+                    "diff": -1044
+                  },
+                  "bans": {
+                    "team": [
+                      "Cassiopeia",
+                      "Ezreal",
+                      "Bard",
+                      "Seraphine",
+                      "Jhin"
+                    ],
+                    "opponent": [
+                      "Nocturne",
+                      "Nautilus",
+                      "Viktor",
+                      "Lucian",
+                      "Xayah"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Jayce",
+                      "Jarvan IV",
+                      "Ryze",
+                      "Ziggs",
+                      "Poppy"
+                    ],
+                    "opponent": [
+                      "Vi",
+                      "Ahri",
+                      "Rumble",
+                      "Kai'Sa",
+                      "Rakan"
+                    ]
+                  }
+                },
+                {
+                  "game_number": 2,
+                  "duration_sec": 1891,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 18,
+                    "opponent": 26
+                  },
+                  "gold_at_15": {
+                    "team": 26955,
+                    "opponent": 28248,
+                    "diff": -1293
+                  },
+                  "bans": {
+                    "team": [
+                      "Cassiopeia",
+                      "Ezreal",
+                      "Bard",
+                      "Orianna",
+                      "Syndra"
+                    ],
+                    "opponent": [
+                      "Viktor",
+                      "Nautilus",
+                      "Jax",
+                      "Locke",
+                      "Azir"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Sejuani",
+                      "Olaf",
+                      "Rell",
+                      "Anivia",
+                      "Tristana"
+                    ],
+                    "opponent": [
+                      "Pantheon",
+                      "Ambessa",
+                      "Karma",
+                      "Akali",
+                      "Sivir"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "split_name": "Versus",
+          "series": [
+            {
+              "date": "2026-01-17",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "GiantX",
+                "slug": "giantx",
+                "logo_url": "/team/giantx.png"
+              },
+              "score": "0-1",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2125,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 20,
+                    "opponent": 19
+                  },
+                  "gold_at_15": {
+                    "team": 26230,
+                    "opponent": 25873,
+                    "diff": 357
+                  },
+                  "bans": {
+                    "team": [
+                      "Nidalee",
+                      "Sion",
+                      "Varus",
+                      "Neeko",
+                      "Jhin"
+                    ],
+                    "opponent": [
+                      "Sylas",
+                      "Qiyana",
+                      "Malphite",
+                      "Nautilus",
+                      "Caitlyn"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Azir",
+                      "Wukong",
+                      "K'Sante",
+                      "Ezreal",
+                      "Bard"
+                    ],
+                    "opponent": [
+                      "Orianna",
+                      "Xin Zhao",
+                      "Rumble",
+                      "Kai'Sa",
+                      "Rakan"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-01-18",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Team Heretics",
+                "slug": "team_heretics",
+                "logo_url": "/team/team_heretics.png"
+              },
+              "score": "1-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2419,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 8
+                  },
+                  "gold_at_15": {
+                    "team": 27295,
+                    "opponent": 26543,
+                    "diff": 752
+                  },
+                  "bans": {
+                    "team": [
+                      "Jayce",
+                      "Aphelios",
+                      "Orianna",
+                      "Varus",
+                      "Alistar"
+                    ],
+                    "opponent": [
+                      "Neeko",
+                      "Taliyah",
+                      "Yunara",
+                      "Bard",
+                      "Rakan"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Ryze",
+                      "Wukong",
+                      "K'Sante",
+                      "Corki",
+                      "Rell"
+                    ],
+                    "opponent": [
+                      "Azir",
+                      "Rumble",
+                      "Pantheon",
+                      "Nautilus",
+                      "Smolder"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-01-19",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Movistar KOI",
+                "slug": "movistar_koi",
+                "logo_url": "/team/movistar_koi.png"
+              },
+              "score": "1-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1601,
+                  "win": true,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 22,
+                    "opponent": 4
+                  },
+                  "gold_at_15": {
+                    "team": 27738,
+                    "opponent": 24816,
+                    "diff": 2922
+                  },
+                  "bans": {
+                    "team": [
+                      "Yunara",
+                      "Poppy",
+                      "Jayce",
+                      "Bard",
+                      "Jarvan IV"
+                    ],
+                    "opponent": [
+                      "Wukong",
+                      "K'Sante",
+                      "Malphite",
+                      "Taliyah",
+                      "Renekton"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Aurora",
+                      "Vi",
+                      "Cassiopeia",
+                      "Varus",
+                      "Neeko"
+                    ],
+                    "opponent": [
+                      "Rumble",
+                      "Ambessa",
+                      "Azir",
+                      "Sivir",
+                      "Nautilus"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-01-24",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "G2 Esports",
+                "slug": "g2_esports",
+                "logo_url": "/team/g2_esports.png"
+              },
+              "score": "0-1",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1769,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 7,
+                    "opponent": 25
+                  },
+                  "gold_at_15": {
+                    "team": 25082,
+                    "opponent": 31081,
+                    "diff": -5999
+                  },
+                  "bans": {
+                    "team": [
+                      "Jayce",
+                      "Varus",
+                      "Orianna",
+                      "Sivir",
+                      "Nautilus"
+                    ],
+                    "opponent": [
+                      "Neeko",
+                      "Yunara",
+                      "Aurora",
+                      "Alistar",
+                      "Poppy"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "K'Sante",
+                      "Azir",
+                      "Ezreal",
+                      "Xin Zhao",
+                      "Karma"
+                    ],
+                    "opponent": [
+                      "Rumble",
+                      "Taliyah",
+                      "Jarvan IV",
+                      "Kai'Sa",
+                      "Rakan"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-01-25",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Team Vitality",
+                "slug": "team_vitality",
+                "logo_url": "/team/team_vitality.png"
+              },
+              "score": "0-1",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1977,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 12,
+                    "opponent": 19
+                  },
+                  "gold_at_15": {
+                    "team": 25475,
+                    "opponent": 27743,
+                    "diff": -2268
+                  },
+                  "bans": {
+                    "team": [
+                      "Renekton",
+                      "Pantheon",
+                      "Jayce",
+                      "Rakan",
+                      "Orianna"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Wukong",
+                      "Poppy",
+                      "Nautilus",
+                      "Azir"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Corki",
+                      "Rumble",
+                      "Vi",
+                      "Nami",
+                      "Swain"
+                    ],
+                    "opponent": [
+                      "Kai'Sa",
+                      "Jarvan IV",
+                      "K'Sante",
+                      "Neeko",
+                      "Zoe"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-01-26",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Los Ratones",
+                "slug": "los_ratones",
+                "logo_url": "/team/los_ratones.png"
+              },
+              "score": "0-1",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2244,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 20
+                  },
+                  "gold_at_15": {
+                    "team": 27353,
+                    "opponent": 24922,
+                    "diff": 2431
+                  },
+                  "bans": {
+                    "team": [
+                      "Sion",
+                      "Dr. Mundo",
+                      "Orianna",
+                      "Karma",
+                      "Bard"
+                    ],
+                    "opponent": [
+                      "Rumble",
+                      "Varus",
+                      "Cassiopeia",
+                      "Ambessa",
+                      "Gnar"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Taliyah",
+                      "Vi",
+                      "Neeko",
+                      "Lucian",
+                      "Nidalee"
+                    ],
+                    "opponent": [
+                      "Ryze",
+                      "Pantheon",
+                      "Caitlyn",
+                      "Nami",
+                      "Gragas"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-01-31",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Fnatic",
+                "slug": "fnatic",
+                "logo_url": "/team/fnatic.png"
+              },
+              "score": "1-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1999,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 15
+                  },
+                  "gold_at_15": {
+                    "team": 28025,
+                    "opponent": 26138,
+                    "diff": 1887
+                  },
+                  "bans": {
+                    "team": [
+                      "Jayce",
+                      "Jarvan IV",
+                      "Orianna",
+                      "Alistar",
+                      "Nautilus"
+                    ],
+                    "opponent": [
+                      "Neeko",
+                      "Rumble",
+                      "Vi",
+                      "Bard",
+                      "Gnar"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Jhin",
+                      "Azir",
+                      "Skarner",
+                      "Rell",
+                      "Rek'Sai"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Pantheon",
+                      "Taliyah",
+                      "Rakan",
+                      "K'Sante"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-02-01",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Natus Vincere",
+                "slug": "natus_vincere",
+                "logo_url": "/team/natus_vincere.png"
+              },
+              "score": "0-1",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2466,
+                  "win": false,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 14,
+                    "opponent": 20
+                  },
+                  "gold_at_15": {
+                    "team": 25222,
+                    "opponent": 27193,
+                    "diff": -1971
+                  },
+                  "bans": {
+                    "team": [
+                      "Sion",
+                      "Yunara",
+                      "Poppy",
+                      "Alistar",
+                      "Rakan"
+                    ],
+                    "opponent": [
+                      "Wukong",
+                      "Taliyah",
+                      "Varus",
+                      "Neeko",
+                      "Rell"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "K'Sante",
+                      "Cassiopeia",
+                      "Malphite",
+                      "Nautilus",
+                      "Kai'Sa"
+                    ],
+                    "opponent": [
+                      "Azir",
+                      "Jayce",
+                      "Gnar",
+                      "Sivir",
+                      "Braum"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-02-02",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Karmine Corp",
+                "slug": "karmine_corp",
+                "logo_url": "/team/karmine_corp.png"
+              },
+              "score": "0-1",
+              "win": false,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 1876,
+                  "win": false,
+                  "side": "Red",
+                  "kills": {
+                    "team": 6,
+                    "opponent": 25
+                  },
+                  "gold_at_15": {
+                    "team": 26431,
+                    "opponent": 29458,
+                    "diff": -3027
+                  },
+                  "bans": {
+                    "team": [
+                      "Yunara",
+                      "Azir",
+                      "Jarvan IV",
+                      "Ryze",
+                      "Akali"
+                    ],
+                    "opponent": [
+                      "Neeko",
+                      "Vi",
+                      "Bard",
+                      "Dr. Mundo",
+                      "Malphite"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Orianna",
+                      "Sivir",
+                      "Rakan",
+                      "Nocturne",
+                      "K'Sante"
+                    ],
+                    "opponent": [
+                      "Varus",
+                      "Jayce",
+                      "Alistar",
+                      "Galio",
+                      "Rumble"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-02-07",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "Karmine Corp Blue",
+                "slug": "karmine_corp_blue",
+                "logo_url": "/team/karmine_corp_blue.png"
+              },
+              "score": "1-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2008,
+                  "win": true,
+                  "side": "Red",
+                  "kills": {
+                    "team": 19,
+                    "opponent": 6
+                  },
+                  "gold_at_15": {
+                    "team": 29929,
+                    "opponent": 24195,
+                    "diff": 5734
+                  },
+                  "bans": {
+                    "team": [
+                      "Rumble",
+                      "Pantheon",
+                      "Jarvan IV",
+                      "Renekton",
+                      "Nautilus"
+                    ],
+                    "opponent": [
+                      "Neeko",
+                      "Varus",
+                      "Cassiopeia",
+                      "Bard",
+                      "K'Sante"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Azir",
+                      "Skarner",
+                      "Yunara",
+                      "Ambessa",
+                      "Alistar"
+                    ],
+                    "opponent": [
+                      "Taliyah",
+                      "Vi",
+                      "Kai'Sa",
+                      "Rakan",
+                      "Aatrox"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "date": "2026-02-08",
+              "is_playoffs": false,
+              "opponent": {
+                "team_name": "SK Gaming",
+                "slug": "sk_gaming",
+                "logo_url": "/team/sk_gaming.png"
+              },
+              "score": "1-0",
+              "win": true,
+              "games": [
+                {
+                  "game_number": 1,
+                  "duration_sec": 2300,
+                  "win": true,
+                  "side": "Blue",
+                  "kills": {
+                    "team": 20,
+                    "opponent": 11
+                  },
+                  "gold_at_15": {
+                    "team": 26559,
+                    "opponent": 25375,
+                    "diff": 1184
+                  },
+                  "bans": {
+                    "team": [
+                      "Irelia",
+                      "Varus",
+                      "Rumble",
+                      "Pantheon",
+                      "Sion"
+                    ],
+                    "opponent": [
+                      "Vi",
+                      "Jarvan IV",
+                      "Cassiopeia",
+                      "Nautilus",
+                      "Renekton"
+                    ]
+                  },
+                  "picks": {
+                    "team": [
+                      "Yunara",
+                      "Wukong",
+                      "Taliyah",
+                      "Alistar",
+                      "Rek'Sai"
+                    ],
+                    "opponent": [
+                      "Azir",
+                      "Xayah",
+                      "Rakan",
+                      "Dr. Mundo",
+                      "Ambessa"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
